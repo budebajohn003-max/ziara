@@ -117,8 +117,8 @@ body{margin:0;background:linear-gradient(180deg,var(--bg-soft) 0%, var(--bg) 100
 .toast.show{display:block}.toast.err{background:#b86a6a}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 .sidebar-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:25}
-.lang-switch{display:flex;gap:6px;padding:0 10px 14px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.10)}
-.lang-btn{flex:1;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e6eff8;border-radius:8px;padding:8px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.lang-switch{display:inline-flex;gap:6px;padding:0 10px 10px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.10);width:auto}
+.lang-btn{border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e6eff8;border-radius:6px;padding:4px 8px;font:inherit;font-size:10px;font-weight:700;cursor:pointer;line-height:1.2;min-width:38px}
 .lang-btn:hover{background:rgba(255,255,255,.12)}
 .lang-btn.active{background:#ffffff;color:#245a96;border-color:#ffffff}
 @media print{
@@ -171,7 +171,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
     </div>
     <div class="menu-label" data-i18n="menu">Menyu</div>
     <nav class="tabs" aria-label="Menyu kuu">
-      <button class="tab active" data-tab="patient"><span class="dot"></span><span data-i18n="navPatient">Mgonjwa na Ziara</span></button>
+      <button class="tab active" data-tab="patient"><span class="dot"></span><span data-i18n="navPatient">Ziara</span></button>
       <button class="tab" data-tab="members"><span class="dot"></span><span data-i18n="navMembers">Wanajumuiya</span></button>
       <button class="tab" data-tab="payments"><span class="dot"></span><span data-i18n="navPayments">Michango</span></button>
       <button class="tab" data-tab="debts"><span class="dot"></span><span data-i18n="navDebts">Madeni na Mahudhurio</span></button>
@@ -185,7 +185,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
       <div style="display:flex;align-items:center;gap:12px;">
         <button class="hamburger" id="menuBtn" aria-label="Fungua menyu" aria-expanded="false" data-i18n-aria="menuOpen">&#9776;</button>
         <div>
-          <h2 id="pageTitle">Mgonjwa na Ziara</h2>
+          <h2 id="pageTitle">Ziara</h2>
           <p class="sub">Jaza taarifa kamili kabla ya kuhifadhi.</p>
         </div>
       </div>
@@ -537,8 +537,8 @@ const I18N = {
     appTitle:'Ziara za Wagonjwa',
     appSubtitle:'Mfumo wa michango na ufuatiliaji wa ziara.',
     language:'Lugha', menu:'Menyu',
-    navPatient:'Mgonjwa na Ziara', navMembers:'Wanajumuiya', navPayments:'Michango', navDebts:'Madeni na Mahudhurio', navReport:'Muhtasari', navTrash:'Takataka',
-    pagePatient:'Mgonjwa na Ziara', pageMembers:'Wanajumuiya', pagePayments:'Michango', pageDebts:'Madeni na Mahudhurio', pageReport:'Muhtasari', pageTrash:'Takataka',
+    navPatient:'Ziara', navMembers:'Wanajumuiya', navPayments:'Michango', navDebts:'Madeni na Mahudhurio', navReport:'Muhtasari', navTrash:'Takataka',
+    pagePatient:'Ziara', pageMembers:'Wanajumuiya', pagePayments:'Michango', pageDebts:'Madeni na Mahudhurio', pageReport:'Muhtasari', pageTrash:'Takataka',
     today:'Leo',
     statCollected:'Jumla ya fedha zilizokusanywa', statDebt:'Jumla ya fedha zinazodaiwa', statDebtMembers:'Wanachama wenye deni', statVisits:'Ziara zilizopangwa',
     visitSchedule:'Ratiba ya ziara', addPatient:'+ Taarifa za mgonjwa',
@@ -606,8 +606,8 @@ const I18N = {
     appTitle:'Patient Visits',
     appSubtitle:'Contributions and visit tracking made simple.',
     language:'Language', menu:'Menu',
-    navPatient:'Patient & Visits', navMembers:'Members', navPayments:'Contributions', navDebts:'Debts & Attendance', navReport:'Summary', navTrash:'Trash',
-    pagePatient:'Patient & Visits', pageMembers:'Members', pagePayments:'Contributions', pageDebts:'Debts & Attendance', pageReport:'Summary', pageTrash:'Trash',
+    navPatient:'Visits', navMembers:'Members', navPayments:'Contributions', navDebts:'Debts & Attendance', navReport:'Summary', navTrash:'Trash',
+    pagePatient:'Visits', pageMembers:'Members', pagePayments:'Contributions', pageDebts:'Debts & Attendance', pageReport:'Summary', pageTrash:'Trash',
     today:'Today',
     statCollected:'Total collected', statDebt:'Total owed', statDebtMembers:'Members with debt', statVisits:'Scheduled visits',
     visitSchedule:'Visit schedule', addPatient:'+ Patient details',
