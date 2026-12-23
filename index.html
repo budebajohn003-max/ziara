@@ -6,72 +6,72 @@
 <title>Mfumo wa Michango na Ziara za Wagonjwa</title>
 <style>
 :root{
-  --bg:#f5f7fb;
-  --bg-soft:#eef3f8;
+  --bg:#edf4fb;
+  --bg-soft:#e6eff9;
   --surface:#ffffff;
-  --surface-alt:#f4f7fb;
-  --ink:#1f2d3d;
-  --muted:#6b7a8c;
-  --line:#dbe5ef;
-  --line-soft:#e8eef5;
-  --primary:#4f7fb3;
-  --primary-strong:#3f6d9e;
-  --primary-soft:#eaf2fa;
-  --accent:#6a96c3;
-  --danger:#c86b6b;
+  --surface-alt:#f2f7fc;
+  --ink:#1e3248;
+  --muted:#627a90;
+  --line:#d2e1f0;
+  --line-soft:#e1eaf4;
+  --primary:#2f6fb8;
+  --primary-strong:#245ea3;
+  --primary-soft:#e6f1fb;
+  --accent:#4a87c8;
+  --danger:#cf6f6f;
   --danger-soft:#fbefef;
-  --danger-text:#9a4f4f;
-  --success:#4f7fb3;
-  --warn-soft:#f8f3e8;
+  --danger-text:#a34f4f;
+  --success:#2f6fb8;
+  --warn-soft:#f8f3e6;
   --warn-text:#8a7246;
-  --sidebar:#2f4560;
-  --sidebar-2:#3a5676;
-  --sidebar-text:#edf3f8;
-  --sidebar-muted:#c8d7e6;
-  --shadow:0 4px 14px rgba(31,45,61,.05);
-  --overlay:rgba(23,33,46,.28);
+  --sidebar:#245a96;
+  --sidebar-2:#2f6fb8;
+  --sidebar-text:#f3f8fd;
+  --sidebar-muted:#d3e4f5;
+  --shadow:0 4px 14px rgba(30,50,72,.06);
+  --overlay:rgba(20,35,55,.30);
   --side:260px;
 }
 html[data-theme="dark"]{
-  --bg:#151b23;
-  --bg-soft:#19222c;
-  --surface:#1d2733;
-  --surface-alt:#223041;
-  --ink:#e6ebf2;
-  --muted:#9aa8b8;
-  --line:#344557;
-  --line-soft:#2b3948;
-  --primary:#8ab4e0;
-  --primary-strong:#a4c8ec;
-  --primary-soft:#243447;
-  --accent:#8fb5dc;
+  --bg:#121b27;
+  --bg-soft:#172333;
+  --surface:#1b2838;
+  --surface-alt:#213247;
+  --ink:#e7eef7;
+  --muted:#9fb1c6;
+  --line:#334b63;
+  --line-soft:#2a3d53;
+  --primary:#6ea8e4;
+  --primary-strong:#8dc0f2;
+  --primary-soft:#22384f;
+  --accent:#7fb4e8;
   --danger:#d98989;
   --danger-soft:#3a2a2f;
   --danger-text:#e8b0b0;
-  --success:#8ab4e0;
+  --success:#6ea8e4;
   --warn-soft:#3a3528;
   --warn-text:#e2cfa3;
-  --sidebar:#182331;
-  --sidebar-2:#1f2f42;
-  --sidebar-text:#e7edf4;
-  --sidebar-muted:#aebccc;
+  --sidebar:#14253a;
+  --sidebar-2:#1d3654;
+  --sidebar-text:#eaf2fa;
+  --sidebar-muted:#b8cce0;
   --shadow:0 6px 18px rgba(0,0,0,.24);
-  --overlay:rgba(0,0,0,.42);
+  --overlay:rgba(0,0,0,.44);
 }
 *{box-sizing:border-box}
 html{color-scheme:light}html[data-theme="dark"]{color-scheme:dark}
-body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI","Noto Sans",Arial,sans-serif;transition:background-color .2s ease,color .2s ease}
+body{margin:0;background:linear-gradient(180deg,var(--bg-soft) 0%, var(--bg) 100%);color:var(--ink);font:15px/1.55 "Segoe UI","Noto Sans",Arial,sans-serif;transition:background-color .2s ease,color .2s ease}
 .app{display:flex;min-height:100vh}
 .sidebar{width:var(--side);background:linear-gradient(180deg,var(--sidebar),var(--sidebar-2));color:var(--sidebar-text);padding:20px 14px;position:sticky;top:0;align-self:flex-start;min-height:100vh;transition:transform .25s ease,background .2s ease;z-index:30;border-right:1px solid rgba(255,255,255,.04)}
 .brand{padding:6px 10px 18px;border-bottom:1px solid rgba(255,255,255,.10);margin-bottom:14px}
-.brand h1{margin:0;font-size:20px;line-height:1.3;color:#f4f8f6}.brand p{margin:6px 0 0;font-size:12px;color:var(--sidebar-muted)}
+.brand h1{margin:0;font-size:20px;line-height:1.3;color:#f7fbff}.brand p{margin:6px 0 0;font-size:12px;color:var(--sidebar-muted)}
 .menu-label{font-size:11px;letter-spacing:.08em;color:var(--sidebar-muted);text-transform:uppercase;padding:10px 10px 6px;font-weight:700}
 .tabs{display:flex;flex-direction:column;gap:6px}
-.tab{border:0;background:transparent;color:#dce7e2;padding:11px 12px;border-radius:10px;cursor:pointer;font-weight:600;text-align:left;font:inherit;display:flex;align-items:center;gap:10px;transition:background .15s ease,color .15s ease}
-.tab:hover{background:rgba(255,255,255,.07)}.tab.active{background:rgba(255,255,255,.14);color:#f7faf8}
-.tab .dot{width:8px;height:8px;border-radius:50%;background:#9bb8a9;flex:0 0 8px}.tab.active .dot{background:#cfe3d8}
+.tab{border:0;background:transparent;color:#e6eff8;padding:11px 12px;border-radius:10px;cursor:pointer;font-weight:600;text-align:left;font:inherit;display:flex;align-items:center;gap:10px;transition:background .15s ease,color .15s ease}
+.tab:hover{background:rgba(255,255,255,.10)}.tab.active{background:rgba(255,255,255,.18);color:#ffffff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.10)}
+.tab .dot{width:8px;height:8px;border-radius:50%;background:#b9d4ee;flex:0 0 8px}.tab.active .dot{background:#ffffff}
 .main{flex:1;min-width:0}
-.topbar{background:var(--surface);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:20;backdrop-filter:saturate(120%) blur(4px)}
+.topbar{background:linear-gradient(180deg,var(--surface) 0%, var(--bg-soft) 100%);border-bottom:1px solid var(--line);padding:10px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:sticky;top:0;z-index:20;backdrop-filter:saturate(120%) blur(4px)}
 .topbar h2{margin:0;font-size:18px;color:var(--ink);font-weight:650}.topbar .sub{margin:2px 0 0;font-size:12px;color:var(--muted);display:none}
 .hamburger{display:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:8px;padding:8px 10px;font-size:20px;cursor:pointer;line-height:1}
 .theme-toggle{border:1px solid var(--line);background:var(--surface-alt);color:var(--ink);border-radius:10px;padding:8px 12px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
@@ -80,6 +80,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI","N
 .content{max-width:1180px;margin:14px auto;padding:0 14px 30px}
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
 .stat,.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.stat{background:linear-gradient(180deg,var(--surface) 0%, var(--primary-soft) 100%)}
 .stat{padding:10px 12px;min-width:0}
 .stat span{display:block;color:var(--muted);font-size:11px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .stat strong{display:block;font-size:18px;margin-top:3px;line-height:1.2;color:var(--ink)}
@@ -93,11 +94,11 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI","N
 .actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:14px}
 .btn{border:0;border-radius:8px;padding:10px 15px;font-weight:700;cursor:pointer;background:var(--primary);color:#fff;font:inherit;font-size:14px;transition:background .15s ease,opacity .15s ease}
 .btn:hover{background:var(--primary-strong)}.btn.secondary{background:var(--surface-alt);color:var(--ink);border:1px solid var(--line)}.btn.secondary:hover{background:var(--primary-soft)}.btn.green{background:var(--primary);color:#fff}.btn.red{background:var(--danger-soft);color:var(--danger-text);border:1px solid #efd6d6}.btn.sm{padding:6px 10px;font-size:12px}
-.tablewrap{overflow:auto;max-height:56vh;border:1px solid var(--line-soft);border-radius:10px;background:var(--surface)}table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line-soft);font-size:13px;vertical-align:middle}th{background:var(--surface-alt);color:var(--muted);white-space:nowrap;position:sticky;top:0;z-index:2;box-shadow:0 1px 0 var(--line)}
+.tablewrap{overflow:auto;max-height:56vh;border:1px solid var(--line);border-radius:10px;background:var(--surface)}table{border-collapse:collapse;width:100%;min-width:620px}th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line-soft);font-size:13px;vertical-align:middle}th{background:var(--primary-soft);color:var(--primary-strong);white-space:nowrap;position:sticky;top:0;z-index:2;box-shadow:0 1px 0 var(--line)}
 .empty{text-align:center;color:var(--muted);padding:25px}.badge{padding:4px 8px;border-radius:20px;background:var(--primary-soft);color:var(--primary-strong);font-size:12px;font-weight:700;white-space:nowrap}.badge.warn{background:var(--warn-soft);color:var(--warn-text)}.badge.danger{background:var(--danger-soft);color:var(--danger-text)}
 .small{font-size:12px;color:var(--muted)}.section{display:none}.section.active{display:block}
 .right{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.money{font-weight:700;color:var(--primary-strong)}
-.toolbar{display:flex;gap:8px;flex-wrap:nowrap;margin-bottom:10px;align-items:flex-end;position:sticky;top:58px;background:var(--surface);z-index:6;padding:8px 0;margin-top:-4px}
+.toolbar{display:flex;gap:8px;flex-wrap:nowrap;margin-bottom:10px;align-items:flex-end;position:sticky;top:58px;background:linear-gradient(180deg,var(--surface) 0%, var(--bg-soft) 100%);z-index:6;padding:8px 6px;margin-top:-4px;border:1px solid var(--line-soft);border-radius:10px}
 .toolbar .field{min-width:0;margin:0}
 .toolbar .field.search-field{flex:3 1 0}
 .toolbar .field.filter{flex:1 1 0}
@@ -116,6 +117,10 @@ body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 "Segoe UI","N
 .toast.show{display:block}.toast.err{background:#b86a6a}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 .sidebar-overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:25}
+.lang-switch{display:flex;gap:6px;padding:0 10px 14px;margin-bottom:8px;border-bottom:1px solid rgba(255,255,255,.10)}
+.lang-btn{flex:1;border:1px solid rgba(255,255,255,.18);background:rgba(255,255,255,.06);color:#e6eff8;border-radius:8px;padding:8px 10px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.lang-btn:hover{background:rgba(255,255,255,.12)}
+.lang-btn.active{background:#ffffff;color:#245a96;border-color:#ffffff}
 @media print{
   .sidebar,.topbar .hamburger,.actions,.action-cell,.toolbar,.btn,.sidebar-overlay,.theme-toggle{display:none !important}
   .main,.content{margin:0;padding:0;max-width:none}
@@ -156,24 +161,29 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
   <div class="sidebar-overlay" id="sidebarOverlay"></div>
   <aside class="sidebar" id="sidebar">
     <div class="brand">
-      <h1>Ziara za Wagonjwa</h1>
-      <p>Mfumo wa michango na ufuatiliaji wa ziara.</p>
+      <h1 data-i18n="appTitle">Ziara za Wagonjwa</h1>
+      <p data-i18n="appSubtitle">Mfumo wa michango na ufuatiliaji wa ziara.</p>
     </div>
-    <div class="menu-label">Menyu</div>
+    <div class="menu-label" data-i18n="language">Lugha</div>
+    <div class="lang-switch" aria-label="Language switch">
+      <button type="button" class="lang-btn active" id="langSw" data-lang="sw">SW</button>
+      <button type="button" class="lang-btn" id="langEn" data-lang="en">EN</button>
+    </div>
+    <div class="menu-label" data-i18n="menu">Menyu</div>
     <nav class="tabs" aria-label="Menyu kuu">
-      <button class="tab active" data-tab="patient"><span class="dot"></span>Mgonjwa na Ziara</button>
-      <button class="tab" data-tab="members"><span class="dot"></span>Wanajumuiya</button>
-      <button class="tab" data-tab="payments"><span class="dot"></span>Michango</button>
-      <button class="tab" data-tab="debts"><span class="dot"></span>Madeni na Mahudhurio</button>
-      <button class="tab" data-tab="report"><span class="dot"></span>Muhtasari</button>
-      <button class="tab" data-tab="trash"><span class="dot"></span>Takataka <span id="trashCountBadge" style="margin-left:auto;background:#ffffff22;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;display:none">0</span></button>
+      <button class="tab active" data-tab="patient"><span class="dot"></span><span data-i18n="navPatient">Mgonjwa na Ziara</span></button>
+      <button class="tab" data-tab="members"><span class="dot"></span><span data-i18n="navMembers">Wanajumuiya</span></button>
+      <button class="tab" data-tab="payments"><span class="dot"></span><span data-i18n="navPayments">Michango</span></button>
+      <button class="tab" data-tab="debts"><span class="dot"></span><span data-i18n="navDebts">Madeni na Mahudhurio</span></button>
+      <button class="tab" data-tab="report"><span class="dot"></span><span data-i18n="navReport">Muhtasari</span></button>
+      <button class="tab" data-tab="trash"><span class="dot"></span><span data-i18n="navTrash">Takataka</span> <span id="trashCountBadge" style="margin-left:auto;background:#ffffff22;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;display:none">0</span></button>
     </nav>
   </aside>
 
   <div class="main">
     <div class="topbar">
       <div style="display:flex;align-items:center;gap:12px;">
-        <button class="hamburger" id="menuBtn" aria-label="Fungua menyu" aria-expanded="false">&#9776;</button>
+        <button class="hamburger" id="menuBtn" aria-label="Fungua menyu" aria-expanded="false" data-i18n-aria="menuOpen">&#9776;</button>
         <div>
           <h2 id="pageTitle">Mgonjwa na Ziara</h2>
           <p class="sub">Jaza taarifa kamili kabla ya kuhifadhi.</p>
@@ -192,38 +202,38 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 
             <section class="section active" id="patient">
       <div class="stats">
-        <div class="stat"><span>Jumla ya fedha zilizokusanywa</span><strong id="totalCollected">TSh 0</strong></div>
-        <div class="stat"><span>Jumla ya fedha zinazodaiwa</span><strong id="totalDebt">TSh 0</strong></div>
-        <div class="stat"><span>Wanachama wenye deni</span><strong id="debtMembers">0</strong></div>
-        <div class="stat"><span>Ziara zilizopangwa</span><strong id="visitCount">0</strong></div>
+        <div class="stat"><span data-i18n="statCollected">Jumla ya fedha zilizokusanywa</span><strong id="totalCollected">TSh 0</strong></div>
+        <div class="stat"><span data-i18n="statDebt">Jumla ya fedha zinazodaiwa</span><strong id="totalDebt">TSh 0</strong></div>
+        <div class="stat"><span data-i18n="statDebtMembers">Wanachama wenye deni</span><strong id="debtMembers">0</strong></div>
+        <div class="stat"><span data-i18n="statVisits">Ziara zilizopangwa</span><strong id="visitCount">0</strong></div>
       </div>
 
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;">Ratiba ya ziara</h2>
+              <h2 style="margin:0;" data-i18n="visitSchedule">Ratiba ya ziara</h2>
               <span class="small" id="visitCountLabel"></span>
             </div>
-            <button class="btn" id="openVisitFormBtn" type="button">+ Taarifa za mgonjwa</button>
+            <button class="btn" id="openVisitFormBtn" type="button" data-i18n="addPatient">+ Taarifa za mgonjwa</button>
           </div>
           <div class="toolbar">
             <div class="field search-field">
-              <label for="visitSearch">Tafuta</label>
-              <input id="visitSearch" placeholder="Tafuta jina, mahali, maelezo...">
+              <label for="visitSearch" data-i18n="search">Tafuta</label>
+              <input id="visitSearch" data-i18n-placeholder="phSearchVisit" placeholder="Tafuta jina, mahali, maelezo...">
             </div>
             <div class="field filter">
-              <label for="visitFilter">Chuja</label>
+              <label for="visitFilter" data-i18n="filter">Chuja</label>
               <select id="visitFilter">
-                <option value="all">Zote</option>
-                <option value="today">Leo</option>
-                <option value="upcoming">Zijazo</option>
-                <option value="past">Zilizopita</option>
+                <option value="all" data-i18n="all">Zote</option>
+                <option value="today" data-i18n="todayOpt">Leo</option>
+                <option value="upcoming" data-i18n="upcoming">Zijazo</option>
+                <option value="past" data-i18n="past">Zilizopita</option>
               </select>
             </div>
           </div>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Mgonjwa</th><th>Mahali</th><th>Tarehe ya ziara</th><th>Maelezo</th><th>Hatua</th></tr></thead>
+              <thead><tr><th data-i18n="patient">Mgonjwa</th><th data-i18n="place">Mahali</th><th data-i18n="visitDate">Tarehe ya ziara</th><th data-i18n="notes">Maelezo</th><th data-i18n="actions">Hatua</th></tr></thead>
               <tbody id="visitsTable"></tbody>
             </table>
           </div>
@@ -234,28 +244,28 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;">Orodha ya wanajumuiya</h2>
+              <h2 style="margin:0;" data-i18n="memberList">Orodha ya wanajumuiya</h2>
               <span class="small" id="memberCountLabel"></span>
             </div>
-            <button class="btn" id="openMemberFormBtn" type="button">+ Sajili mwanajumuiya</button>
+            <button class="btn" id="openMemberFormBtn" type="button" data-i18n="addMember">+ Sajili mwanajumuiya</button>
           </div>
           <div class="toolbar">
             <div class="field search-field">
-              <label for="memberSearch">Tafuta</label>
-              <input id="memberSearch" placeholder="Tafuta jina au simu...">
+              <label for="memberSearch" data-i18n="search">Tafuta</label>
+              <input id="memberSearch" data-i18n-placeholder="phSearchMember" placeholder="Tafuta jina au simu...">
             </div>
             <div class="field filter">
-              <label for="memberFilter">Chuja</label>
+              <label for="memberFilter" data-i18n="filter">Chuja</label>
               <select id="memberFilter">
-                <option value="all">Wote</option>
-                <option value="debt">Wenye deni</option>
-                <option value="clear">Wasio na deni</option>
+                <option value="all" data-i18n="allPeople">Wote</option>
+                <option value="debt" data-i18n="withDebt">Wenye deni</option>
+                <option value="clear" data-i18n="noDebt">Wasio na deni</option>
               </select>
             </div>
           </div>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Jina</th><th>Simu</th><th>Mchango/ziara</th><th>Jumla aliyotoa</th><th>Deni</th><th>Hali</th><th>Hatua</th></tr></thead>
+              <thead><tr><th data-i18n="name">Jina</th><th data-i18n="phone">Simu</th><th data-i18n="contributionPerVisit">Mchango/ziara</th><th data-i18n="totalPaid">Jumla aliyotoa</th><th data-i18n="debt">Deni</th><th data-i18n="status">Hali</th><th data-i18n="actions">Hatua</th></tr></thead>
               <tbody id="membersTable"></tbody>
             </table>
           </div>
@@ -266,28 +276,28 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;">Historia ya michango</h2>
+              <h2 style="margin:0;" data-i18n="paymentHistory">Historia ya michango</h2>
               <span class="small" id="paymentCountLabel"></span>
             </div>
-            <button class="btn green" id="openPaymentFormBtn" type="button">+ Rekodi mchango</button>
+            <button class="btn green" id="openPaymentFormBtn" type="button" data-i18n="addPayment">+ Rekodi mchango</button>
           </div>
           <div class="toolbar">
             <div class="field search-field">
-              <label for="paymentSearch">Tafuta</label>
-              <input id="paymentSearch" placeholder="Tafuta jina, ziara...">
+              <label for="paymentSearch" data-i18n="search">Tafuta</label>
+              <input id="paymentSearch" data-i18n-placeholder="phSearchPayment" placeholder="Tafuta jina, ziara...">
             </div>
             <div class="field filter">
-              <label for="paymentFilter">Chuja</label>
+              <label for="paymentFilter" data-i18n="filter">Chuja</label>
               <select id="paymentFilter">
-                <option value="all">Zote</option>
-                <option value="approved">Imeidhinishwa</option>
-                <option value="pending">Inasubiri</option>
+                <option value="all" data-i18n="all">Zote</option>
+                <option value="approved" data-i18n="approved">Imeidhinishwa</option>
+                <option value="pending" data-i18n="pending">Inasubiri</option>
               </select>
             </div>
           </div>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Mtoaji</th><th>Ziara</th><th>Tarehe</th><th>Kiasi</th><th>Hali</th><th>Hatua</th></tr></thead>
+              <thead><tr><th data-i18n="payer">Mtoaji</th><th data-i18n="visit">Ziara</th><th data-i18n="date">Tarehe</th><th data-i18n="amount">Kiasi</th><th data-i18n="status">Hali</th><th data-i18n="actions">Hatua</th></tr></thead>
               <tbody id="paymentsTable"></tbody>
             </table>
           </div>
@@ -296,25 +306,25 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 
       <section class="section" id="debts">
         <div class="card">
-          <h2>4. Madeni na mahudhurio ya michango</h2>
-          <p class="small">Mfumo unalinganisha kila mwanachama na kila ziara iliyorekodiwa. Kama hajatoa mchango wa ziara (au hajakamilisha), kiasi kinachobaki huhesabiwa kama deni.</p>
+          <h2 data-i18n="debtsTitle">4. Madeni na mahudhurio ya michango</h2>
+          <p class="small" data-i18n="debtsDesc">Mfumo unalinganisha kila mwanachama na kila ziara iliyorekodiwa. Kama hajatoa mchango wa ziara (au hajakamilisha), kiasi kinachobaki huhesabiwa kama deni.</p>
           <div class="toolbar" style="margin-top:14px;">
             <div class="field search-field">
-              <label for="debtSearch">Tafuta</label>
-              <input id="debtSearch" placeholder="Tafuta mwanajumuiya...">
+              <label for="debtSearch" data-i18n="search">Tafuta</label>
+              <input id="debtSearch" data-i18n-placeholder="phSearchDebt" placeholder="Tafuta mwanajumuiya...">
             </div>
             <div class="field filter">
-              <label for="debtFilter">Chuja</label>
+              <label for="debtFilter" data-i18n="filter">Chuja</label>
               <select id="debtFilter">
-                <option value="all">Wote</option>
-                <option value="debt">Wenye deni</option>
-                <option value="clear">Waliokamilisha</option>
+                <option value="all" data-i18n="allPeople">Wote</option>
+                <option value="debt" data-i18n="withDebt">Wenye deni</option>
+                <option value="clear" data-i18n="cleared">Waliokamilisha</option>
               </select>
             </div>
           </div>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Mwanajumuiya</th><th>Ziara zilizorekodiwa</th><th>Alizochangia</th><th>Alizokosa</th><th>Alivyotoa</th><th>Deni lililobaki</th><th>Hali</th></tr></thead>
+              <thead><tr><th data-i18n="member">Mwanajumuiya</th><th data-i18n="visitsRecorded">Ziara zilizorekodiwa</th><th data-i18n="contributed">Alizochangia</th><th data-i18n="missed">Alizokosa</th><th data-i18n="paidAmount">Alivyotoa</th><th data-i18n="debtRemain">Deni lililobaki</th><th data-i18n="status">Hali</th></tr></thead>
               <tbody id="debtsTable"></tbody>
             </table>
           </div>
@@ -324,13 +334,13 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
       <section class="section" id="report">
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
-            <h2 style="margin:0;">5. Muhtasari wa fedha</h2>
-            <button class="btn secondary" onclick="window.print()">Chapisha / Hifadhi PDF</button>
+            <h2 style="margin:0;" data-i18n="reportTitle">5. Muhtasari wa fedha</h2>
+            <button class="btn secondary" onclick="window.print()" data-i18n="printPdf">Chapisha / Hifadhi PDF</button>
           </div>
-          <h2 style="font-size:16px;margin:0 0 12px;color:var(--navy);">Jumla ya fedha kwa kila ziara / mgonjwa</h2>
+          <h2 style="font-size:16px;margin:0 0 12px;color:var(--ink);" data-i18n="reportPerVisit">Jumla ya fedha kwa kila ziara / mgonjwa</h2>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Mgonjwa</th><th>Mahali</th><th>Tarehe ya ziara</th><th>Jumla iliyokusanywa</th></tr></thead>
+              <thead><tr><th data-i18n="patient">Mgonjwa</th><th data-i18n="place">Mahali</th><th data-i18n="visitDate">Tarehe ya ziara</th><th data-i18n="collectedTotal">Jumla iliyokusanywa</th></tr></thead>
               <tbody id="visitTotals"></tbody>
             </table>
           </div>
@@ -341,36 +351,36 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;">Takataka</h2>
-              <span class="small">Vitu ulivyofuta vinaweza kurudishwa.</span>
+              <h2 style="margin:0;" data-i18n="trashTitle">Takataka</h2>
+              <span class="small" data-i18n="trashDesc">Vitu ulivyofuta vinaweza kurudishwa.</span>
             </div>
-            <button class="btn red" id="emptyTrashBtn" type="button">Futa kabisa zote</button>
+            <button class="btn red" id="emptyTrashBtn" type="button" data-i18n="emptyTrash">Futa kabisa zote</button>
           </div>
           <div class="toolbar">
             <div class="field search-field">
-              <label for="trashSearch">Tafuta</label>
-              <input id="trashSearch" placeholder="Tafuta kwenye takataka...">
+              <label for="trashSearch" data-i18n="search">Tafuta</label>
+              <input id="trashSearch" data-i18n-placeholder="phSearchTrash" placeholder="Tafuta kwenye takataka...">
             </div>
             <div class="field filter">
-              <label for="trashFilter">Aina</label>
+              <label for="trashFilter" data-i18n="type">Aina</label>
               <select id="trashFilter">
-                <option value="all">Zote</option>
-                <option value="visit">Ziara</option>
-                <option value="member">Wanajumuiya</option>
-                <option value="payment">Michango</option>
+                <option value="all" data-i18n="all">Zote</option>
+                <option value="visit" data-i18n="trashVisit">Ziara</option>
+                <option value="member" data-i18n="trashMember">Wanajumuiya</option>
+                <option value="payment" data-i18n="trashPayment">Michango</option>
               </select>
             </div>
           </div>
           <div class="tablewrap">
             <table>
-              <thead><tr><th>Aina</th><th>Maelezo</th><th>Ilifutwa</th><th>Hatua</th></tr></thead>
+              <thead><tr><th data-i18n="type">Aina</th><th data-i18n="details">Maelezo</th><th data-i18n="deletedAt">Ilifutwa</th><th data-i18n="actions">Hatua</th></tr></thead>
               <tbody id="trashTable"></tbody>
             </table>
           </div>
         </div>
       </section>
 
-      <footer>Taarifa zinahifadhiwa kwenye kifaa chako.</footer>
+      <footer data-i18n="footer">Taarifa zinahifadhiwa kwenye kifaa chako.</footer>
     </main>
   </div>
 </div>
@@ -379,38 +389,38 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 <div class="overlay" id="visitFormOverlay" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="visitFormTitle">
     <div class="modal-head">
-      <h3 id="visitFormTitle">Taarifa za mgonjwa</h3>
-      <button class="btn secondary sm" id="closeVisitForm" type="button" aria-label="Funga">Funga</button>
+      <h3 id="visitFormTitle" data-i18n="patientFormTitle">Taarifa za mgonjwa</h3>
+      <button class="btn secondary sm" id="closeVisitForm" type="button" aria-label="Funga" data-i18n="close">Funga</button>
     </div>
     <div class="modal-body">
       <form id="patientForm" class="grid" novalidate>
         <div class="field">
-          <label for="patientName">Jina la mgonjwa <span class="req">*</span></label>
-          <input id="patientName" required placeholder="Mfano: Juma Ally">
-          <div class="err" id="err-patientName">Jina la mgonjwa linahitajika.</div>
+          <label for="patientName"><span data-i18n="patientName">Jina la mgonjwa</span> <span class="req">*</span></label>
+          <input id="patientName" required data-i18n-placeholder="phPatientName" placeholder="Mfano: Juma Ally">
+          <div class="err" id="err-patientName" data-i18n="errPatientName">Jina la mgonjwa linahitajika.</div>
         </div>
         <div class="field">
-          <label for="patientPlace">Mahali anapopatikana / nyumbani <span class="req">*</span></label>
-          <input id="patientPlace" required placeholder="Mtaa, kata au eneo">
-          <div class="err" id="err-patientPlace">Mahali panahitajika.</div>
+          <label for="patientPlace"><span data-i18n="patientPlace">Mahali anapopatikana / nyumbani</span> <span class="req">*</span></label>
+          <input id="patientPlace" required data-i18n-placeholder="phPlace" placeholder="Mtaa, kata au eneo">
+          <div class="err" id="err-patientPlace" data-i18n="errPlace">Mahali panahitajika.</div>
         </div>
         <div class="field">
-          <label for="visitDate">Tarehe ya ziara <span class="req">*</span></label>
+          <label for="visitDate"><span data-i18n="visitDateLabel">Tarehe ya ziara</span> <span class="req">*</span></label>
           <input id="visitDate" type="date" required>
-          <div class="err" id="err-visitDate">Tarehe ya ziara inahitajika.</div>
+          <div class="err" id="err-visitDate" data-i18n="errVisitDate">Tarehe ya ziara inahitajika.</div>
         </div>
         <div class="field">
-          <label for="visitNote">Sababu / maelezo <span class="req">*</span></label>
-          <input id="visitNote" required placeholder="Maelezo ya ziara">
-          <div class="err" id="err-visitNote">Maelezo ya ziara yanahitajika.</div>
+          <label for="visitNote"><span data-i18n="visitNoteLabel">Sababu / maelezo</span> <span class="req">*</span></label>
+          <input id="visitNote" required data-i18n-placeholder="phVisitNote" placeholder="Maelezo ya ziara">
+          <div class="err" id="err-visitNote" data-i18n="errVisitNote">Maelezo ya ziara yanahitajika.</div>
         </div>
         <div class="actions wide" style="margin-top:4px;">
-          <button class="btn" type="submit" id="saveVisitBtn">Hifadhi taarifa na panga ziara</button>
-          <button class="btn secondary" type="button" id="clearPatient">Futa fomu</button>
-          <button class="btn secondary" type="button" id="cancelVisitEdit">Ghairi</button>
+          <button class="btn" type="submit" id="saveVisitBtn" data-i18n="saveVisit">Hifadhi taarifa na panga ziara</button>
+          <button class="btn secondary" type="button" id="clearPatient" data-i18n="clearForm">Futa fomu</button>
+          <button class="btn secondary" type="button" id="cancelVisitEdit" data-i18n="cancel">Ghairi</button>
         </div>
       </form>
-      <p class="small" style="margin-top:10px;"><span class="req">*</span> Sehemu zote zenye alama ya nyota lazima zijazwe kabla ya kuhifadhi.</p>
+      <p class="small" style="margin-top:10px;"><span class="req">*</span> <span data-i18n="requiredMark">Sehemu zote zenye alama ya nyota lazima zijazwe kabla ya kuhifadhi.</span></p>
     </div>
   </div>
 </div>
@@ -419,32 +429,32 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 <div class="overlay" id="memberFormOverlay" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="memberFormTitle">
     <div class="modal-head">
-      <h3 id="memberFormTitle">Sajili mwanajumuiya</h3>
-      <button class="btn secondary sm" id="closeMemberForm" type="button" aria-label="Funga">Funga</button>
+      <h3 id="memberFormTitle" data-i18n="memberFormTitle">Sajili mwanajumuiya</h3>
+      <button class="btn secondary sm" id="closeMemberForm" type="button" aria-label="Funga" data-i18n="close">Funga</button>
     </div>
     <div class="modal-body">
       <form id="memberForm" class="grid" novalidate>
         <div class="field">
-          <label for="memberName">Jina la mwanajumuiya <span class="req">*</span></label>
-          <input id="memberName" required placeholder="Jina kamili">
-          <div class="err" id="err-memberName">Jina la mwanajumuiya linahitajika.</div>
+          <label for="memberName"><span data-i18n="memberName">Jina la mwanajumuiya</span> <span class="req">*</span></label>
+          <input id="memberName" required data-i18n-placeholder="phMemberName" placeholder="Jina kamili">
+          <div class="err" id="err-memberName" data-i18n="errMemberName">Jina la mwanajumuiya linahitajika.</div>
         </div>
         <div class="field">
-          <label for="memberPhone">Namba ya simu (hiari)</label>
-          <input id="memberPhone" placeholder="07XXXXXXXX">
+          <label for="memberPhone" data-i18n="memberPhone">Namba ya simu (hiari)</label>
+          <input id="memberPhone" data-i18n-placeholder="phPhone" placeholder="07XXXXXXXX">
         </div>
         <div class="field">
-          <label for="requiredAmount">Kiasi cha mchango kwa kila ziara (TSh) <span class="req">*</span></label>
+          <label for="requiredAmount"><span data-i18n="amountPerVisit">Kiasi cha mchango kwa kila ziara (TSh)</span> <span class="req">*</span></label>
           <input id="requiredAmount" type="number" min="1" step="100" value="5000" required>
-          <div class="err" id="err-requiredAmount">Weka kiasi sahihi cha mchango.</div>
+          <div class="err" id="err-requiredAmount" data-i18n="errAmount">Weka kiasi sahihi cha mchango.</div>
         </div>
         <div class="actions wide" style="margin-top:4px;">
-          <button class="btn" type="submit" id="saveMemberBtn">Hifadhi mwanajumuiya</button>
-          <button class="btn secondary" type="button" id="clearMember">Futa fomu</button>
-          <button class="btn secondary" type="button" id="cancelMemberEdit">Ghairi</button>
+          <button class="btn" type="submit" id="saveMemberBtn" data-i18n="saveMember">Hifadhi mwanajumuiya</button>
+          <button class="btn secondary" type="button" id="clearMember" data-i18n="clearForm">Futa fomu</button>
+          <button class="btn secondary" type="button" id="cancelMemberEdit" data-i18n="cancel">Ghairi</button>
         </div>
       </form>
-      <p class="small" style="margin-top:10px;"><span class="req">*</span> Sehemu zenye nyota lazima zijazwe.</p>
+      <p class="small" style="margin-top:10px;"><span class="req">*</span> <span data-i18n="memberRequired">Sehemu zenye nyota lazima zijazwe.</span></p>
     </div>
   </div>
 </div>
@@ -453,51 +463,51 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 <div class="overlay" id="paymentFormOverlay" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="paymentFormTitle">
     <div class="modal-head">
-      <h3 id="paymentFormTitle">Rekodi mchango</h3>
-      <button class="btn secondary sm" id="closePaymentForm" type="button" aria-label="Funga">Funga</button>
+      <h3 id="paymentFormTitle" data-i18n="paymentFormTitle">Rekodi mchango</h3>
+      <button class="btn secondary sm" id="closePaymentForm" type="button" aria-label="Funga" data-i18n="close">Funga</button>
     </div>
     <div class="modal-body">
       <form id="paymentForm" class="grid" novalidate>
         <div class="field">
-          <label for="payer">Jina la mwanajumuiya <span class="req">*</span></label>
-          <select id="payer" required><option value="">Chagua mwanachama</option></select>
-          <div class="err" id="err-payer">Chagua mwanajumuiya.</div>
+          <label for="payer"><span data-i18n="payerLabel">Jina la mwanajumuiya</span> <span class="req">*</span></label>
+          <select id="payer" required><option value="" data-i18n="chooseMember">Chagua mwanachama</option></select>
+          <div class="err" id="err-payer" data-i18n="errPayer">Chagua mwanajumuiya.</div>
         </div>
         <div class="field">
-          <label for="paymentAmount">Kiasi (TSh) <span class="req">*</span></label>
-          <input id="paymentAmount" type="number" min="1" step="100" required placeholder="Mfano: 5000">
-          <div class="err" id="err-paymentAmount">Weka kiasi sahihi.</div>
+          <label for="paymentAmount"><span data-i18n="amountLabel">Kiasi (TSh)</span> <span class="req">*</span></label>
+          <input id="paymentAmount" type="number" min="1" step="100" required data-i18n-placeholder="phAmount" placeholder="Mfano: 5000">
+          <div class="err" id="err-paymentAmount" data-i18n="errPayAmount">Weka kiasi sahihi.</div>
         </div>
         <div class="field">
-          <label for="visitSelect">Ziara husika <span class="req">*</span></label>
-          <select id="visitSelect" required><option value="">Chagua ziara</option></select>
-          <div class="err" id="err-visitSelect">Chagua ziara husika.</div>
+          <label for="visitSelect"><span data-i18n="visitLabel">Ziara husika</span> <span class="req">*</span></label>
+          <select id="visitSelect" required><option value="" data-i18n="chooseVisit">Chagua ziara</option></select>
+          <div class="err" id="err-visitSelect" data-i18n="errVisit">Chagua ziara husika.</div>
         </div>
         <div class="field">
-          <label for="paymentDate">Tarehe ya mchango <span class="req">*</span></label>
+          <label for="paymentDate"><span data-i18n="paymentDateLabel">Tarehe ya mchango</span> <span class="req">*</span></label>
           <input id="paymentDate" type="date" required>
-          <div class="err" id="err-paymentDate">Tarehe inahitajika.</div>
+          <div class="err" id="err-paymentDate" data-i18n="errPayDate">Tarehe inahitajika.</div>
         </div>
         <div class="field">
-          <label for="paymentStatus">Hali (Approved) <span class="req">*</span></label>
+          <label for="paymentStatus"><span data-i18n="paymentStatusLabel">Hali (Approved)</span> <span class="req">*</span></label>
           <select id="paymentStatus" required>
-            <option value="">Chagua hali</option>
-            <option value="approved">Imeidhinishwa (Approved)</option>
-            <option value="pending">Inasubiri (Pending)</option>
+            <option value="" data-i18n="chooseStatus">Chagua hali</option>
+            <option value="approved" data-i18n="approvedOpt">Imeidhinishwa (Approved)</option>
+            <option value="pending" data-i18n="pendingOpt">Inasubiri (Pending)</option>
           </select>
-          <div class="err" id="err-paymentStatus">Chagua hali ya mchango.</div>
+          <div class="err" id="err-paymentStatus" data-i18n="errStatus">Chagua hali ya mchango.</div>
         </div>
         <div class="field">
-          <label for="paymentNote">Maelezo (hiari)</label>
-          <input id="paymentNote" placeholder="Taslimu, simu n.k.">
+          <label for="paymentNote" data-i18n="paymentNoteLabel">Maelezo (hiari)</label>
+          <input id="paymentNote" data-i18n-placeholder="phPayNote" placeholder="Taslimu, simu n.k.">
         </div>
         <div class="actions wide" style="margin-top:4px;">
-          <button class="btn green" type="submit" id="savePaymentBtn">Hifadhi / Save</button>
-          <button class="btn secondary" type="button" id="clearPayment">Futa fomu</button>
-          <button class="btn secondary" type="button" id="cancelPaymentEdit">Ghairi</button>
+          <button class="btn green" type="submit" id="savePaymentBtn" data-i18n="savePayment">Hifadhi / Save</button>
+          <button class="btn secondary" type="button" id="clearPayment" data-i18n="clearForm">Futa fomu</button>
+          <button class="btn secondary" type="button" id="cancelPaymentEdit" data-i18n="cancel">Ghairi</button>
         </div>
       </form>
-      <p class="small" style="margin-top:10px;"><span class="req">*</span> Jaza sehemu zote zinazohitajika kabla ya kuhifadhi.</p>
+      <p class="small" style="margin-top:10px;"><span class="req">*</span> <span data-i18n="paymentRequired">Jaza sehemu zote zinazohitajika kabla ya kuhifadhi.</span></p>
     </div>
   </div>
 </div>
@@ -506,12 +516,12 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 <div class="overlay" id="viewOverlay" aria-hidden="true">
   <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="modal-head">
-      <h3 id="modalTitle">Maelezo</h3>
-      <button class="btn secondary sm" id="closeModal" aria-label="Funga">Funga</button>
+      <h3 id="modalTitle" data-i18n="details">Maelezo</h3>
+      <button class="btn secondary sm" id="closeModal" aria-label="Funga" data-i18n="close">Funga</button>
     </div>
     <div class="modal-body" id="modalBody"></div>
     <div class="modal-foot">
-      <button class="btn secondary" id="closeModal2">Funga</button>
+      <button class="btn secondary" id="closeModal2" data-i18n="close">Funga</button>
     </div>
   </div>
 </div>
@@ -520,6 +530,184 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
 <script>
 const KEY = 'jumuiya_patient_visit_prototype_v1';
 const THEME_KEY = 'ziara_theme';
+const LANG_KEY = 'ziara_lang';
+
+const I18N = {
+  sw: {
+    appTitle:'Ziara za Wagonjwa',
+    appSubtitle:'Mfumo wa michango na ufuatiliaji wa ziara.',
+    language:'Lugha', menu:'Menyu',
+    navPatient:'Mgonjwa na Ziara', navMembers:'Wanajumuiya', navPayments:'Michango', navDebts:'Madeni na Mahudhurio', navReport:'Muhtasari', navTrash:'Takataka',
+    pagePatient:'Mgonjwa na Ziara', pageMembers:'Wanajumuiya', pagePayments:'Michango', pageDebts:'Madeni na Mahudhurio', pageReport:'Muhtasari', pageTrash:'Takataka',
+    today:'Leo',
+    statCollected:'Jumla ya fedha zilizokusanywa', statDebt:'Jumla ya fedha zinazodaiwa', statDebtMembers:'Wanachama wenye deni', statVisits:'Ziara zilizopangwa',
+    visitSchedule:'Ratiba ya ziara', addPatient:'+ Taarifa za mgonjwa',
+    search:'Tafuta', filter:'Chuja', all:'Zote', todayOpt:'Leo', upcoming:'Zijazo', past:'Zilizopita',
+    patient:'Mgonjwa', place:'Mahali', visitDate:'Tarehe ya ziara', notes:'Maelezo', actions:'Hatua',
+    view:'Tazama', edit:'Hariri', del:'Futa',
+    memberList:'Orodha ya wanajumuiya', addMember:'+ Sajili mwanajumuiya',
+    name:'Jina', phone:'Simu', contributionPerVisit:'Mchango/ziara', totalPaid:'Jumla aliyotoa', debt:'Deni', status:'Hali',
+    withDebt:'Wenye deni', noDebt:'Wasio na deni',
+    paymentHistory:'Historia ya michango', addPayment:'+ Rekodi mchango',
+    payer:'Mtoaji', visit:'Ziara', date:'Tarehe', amount:'Kiasi',
+    approved:'Imeidhinishwa', pending:'Inasubiri',
+    debtsTitle:'4. Madeni na mahudhurio ya michango',
+    debtsDesc:'Mfumo unalinganisha kila mwanachama na kila ziara iliyorekodiwa. Kama hajatoa mchango wa ziara (au hajakamilisha), kiasi kinachobaki huhesabiwa kama deni.',
+    member:'Mwanajumuiya', visitsRecorded:'Ziara zilizorekodiwa', contributed:'Alizochangia', missed:'Alizokosa', paidAmount:'Alivyotoa', debtRemain:'Deni lililobaki',
+    allPeople:'Wote', cleared:'Waliokamilisha',
+    reportTitle:'5. Muhtasari wa fedha', printPdf:'Chapisha / Hifadhi PDF',
+    reportPerVisit:'Jumla ya fedha kwa kila ziara / mgonjwa', collectedTotal:'Jumla iliyokusanywa',
+    trashTitle:'Takataka', trashDesc:'Vitu ulivyofuta vinaweza kurudishwa.', emptyTrash:'Futa kabisa zote',
+    type:'Aina', details:'Maelezo', deletedAt:'Ilifutwa', restore:'Rudisha', deleteForever:'Futa kabisa',
+    noVisits:'Hakuna ziara inayolingana na utafutaji.',
+    noMembers:'Hakuna mwanajumuiya anayelingana na utafutaji.',
+    noPayments:'Hakuna mchango unaolingana na utafutaji.',
+    noDebts:'Hakuna taarifa zinazolingana.',
+    noTrash:'Hakuna kitu kwenye takataka.',
+    noVisitsYet:'Hakuna ziara.',
+    countVisits:'ziara', countMembers:'wanachama', countPayments:'michango',
+    patientFormTitle:'Taarifa za mgonjwa', editPatientTitle:'Hariri taarifa za mgonjwa',
+    patientName:'Jina la mgonjwa', patientPlace:'Mahali anapopatikana / nyumbani', visitDateLabel:'Tarehe ya ziara', visitNoteLabel:'Sababu / maelezo',
+    saveVisit:'Hifadhi taarifa na panga ziara', updateVisit:'Sasisha taarifa za ziara',
+    clearForm:'Futa fomu', cancel:'Ghairi', close:'Funga',
+    requiredMark:'Sehemu zote zenye alama ya nyota lazima zijazwe kabla ya kuhifadhi.',
+    memberFormTitle:'Sajili mwanajumuiya', editMemberTitle:'Hariri mwanajumuiya',
+    memberName:'Jina la mwanajumuiya', memberPhone:'Namba ya simu (hiari)', amountPerVisit:'Kiasi cha mchango kwa kila ziara (TSh)',
+    saveMember:'Hifadhi mwanajumuiya', updateMember:'Sasisha mwanajumuiya', memberRequired:'Sehemu zenye nyota lazima zijazwe.',
+    paymentFormTitle:'Rekodi mchango', editPaymentTitle:'Hariri mchango',
+    payerLabel:'Jina la mwanajumuiya', amountLabel:'Kiasi (TSh)', visitLabel:'Ziara husika', paymentDateLabel:'Tarehe ya mchango', paymentStatusLabel:'Hali (Approved)', paymentNoteLabel:'Maelezo (hiari)',
+    chooseMember:'Chagua mwanachama', chooseVisit:'Chagua ziara', chooseStatus:'Chagua hali',
+    approvedOpt:'Imeidhinishwa (Approved)', pendingOpt:'Inasubiri (Pending)',
+    savePayment:'Hifadhi / Save', updatePayment:'Sasisha mchango', paymentRequired:'Jaza sehemu zote zinazohitajika kabla ya kuhifadhi.',
+    errPatientName:'Jina la mgonjwa linahitajika.', errPlace:'Mahali panahitajika.', errVisitDate:'Tarehe ya ziara inahitajika.', errVisitNote:'Maelezo ya ziara yanahitajika.',
+    errMemberName:'Jina la mwanajumuiya linahitajika.', errAmount:'Weka kiasi sahihi cha mchango.', errPayer:'Chagua mwanajumuiya.', errPayAmount:'Weka kiasi sahihi.', errVisit:'Chagua ziara husika.', errPayDate:'Tarehe inahitajika.', errStatus:'Chagua hali ya mchango.',
+    toastFillVisit:'Jaza sehemu zote zinazohitajika za ziara.', toastVisitUpdated:'Taarifa za ziara zimesasishwa.', toastVisitSaved:'Ziara imehifadhiwa.',
+    toastFillMember:'Jaza taarifa za mwanajumuiya kikamilifu.', toastMemberUpdated:'Taarifa za mwanajumuiya zimesasishwa.', toastMemberSaved:'Mwanajumuiya amehifadhiwa.',
+    toastFillPayment:'Jaza sehemu zote za mchango kabla ya kuhifadhi.', toastPaymentUpdated:'Mchango umesasishwa.', toastPaymentSaved:'Mchango umehifadhiwa.',
+    confirmDeleteVisit:'Futa ziara ya "{name}"?', confirmDeleteMember:'Futa "{name}"?', confirmDeletePayment:'Futa mchango huu?',
+    toastVisitDeleted:'Ziara imehamishwa kwenye Takataka.', toastMemberDeleted:'Mwanajumuiya amehamishwa kwenye Takataka.', toastPaymentDeleted:'Mchango umehamishwa kwenye Takataka.',
+    visitDetails:'Maelezo ya Ziara', memberDetails:'Maelezo ya Mwanajumuiya', paymentDetails:'Maelezo ya Mchango',
+    visitCollected:'Jumla iliyokusanywa', approvedContribs:'Idadi ya michango (imeidhinishwa)',
+    dueVisits:'Ziara zilizorekodiwa', fullyContributed:'Ziara alizochangia kikamilifu', missedOrIncomplete:'Ziara alizokosa/kukamilisha', totalApproved:'Jumla aliyotoa (imeidhinishwa)', remainingDebt:'Deni lililobaki', hasDebt:'Ana deni', noDebtStatus:'Hana deni',
+    memberDeleted:'Mwanachama amefutwa', visitDeleted:'Ziara imefutwa',
+    trashVisit:'Ziara', trashMember:'Mwanajumuiya', trashPayment:'Mchango', trashItem:'Kitu',
+    restored:'Kimerudishwa.', confirmDeleteForever:'Futa kabisa kitu hiki? Hakiwezi kurudishwa.', deletedForever:'Kimefutwa kabisa.',
+    trashEmpty:'Takataka tupu.', confirmEmptyTrash:'Futa kabisa vitu vyote vilivyo kwenye takataka?', trashEmptied:'Takataka imefutwa.',
+    footer:'Taarifa zinahifadhiwa kwenye kifaa chako.',
+    dash:'—',
+    phPatientName:'Mfano: Juma Ally', phPlace:'Mtaa, kata au eneo', phVisitNote:'Maelezo ya ziara', phSearchVisit:'Tafuta jina, mahali, maelezo...',
+    phMemberName:'Jina kamili', phPhone:'07XXXXXXXX', phSearchMember:'Tafuta jina au simu...',
+    phAmount:'Mfano: 5000', phPayNote:'Taslimu, simu n.k.', phSearchPayment:'Tafuta jina, ziara...', phSearchDebt:'Tafuta mwanajumuiya...', phSearchTrash:'Tafuta kwenye takataka...',
+    themeDark:'Giza', themeLight:'Mwanga', themeToLight:'Badili kwenda mwanga', themeToDark:'Badili kwenda giza',
+    menuOpen:'Fungua menyu',
+    paidStatusDebt:'Ana deni', paidStatusOk:'Hana deni', paidStatusCleared:'Amekamilisha'
+  },
+  en: {
+    appTitle:'Patient Visits',
+    appSubtitle:'Contributions and visit tracking made simple.',
+    language:'Language', menu:'Menu',
+    navPatient:'Patient & Visits', navMembers:'Members', navPayments:'Contributions', navDebts:'Debts & Attendance', navReport:'Summary', navTrash:'Trash',
+    pagePatient:'Patient & Visits', pageMembers:'Members', pagePayments:'Contributions', pageDebts:'Debts & Attendance', pageReport:'Summary', pageTrash:'Trash',
+    today:'Today',
+    statCollected:'Total collected', statDebt:'Total owed', statDebtMembers:'Members with debt', statVisits:'Scheduled visits',
+    visitSchedule:'Visit schedule', addPatient:'+ Patient details',
+    search:'Search', filter:'Filter', all:'All', todayOpt:'Today', upcoming:'Upcoming', past:'Past',
+    patient:'Patient', place:'Location', visitDate:'Visit date', notes:'Notes', actions:'Actions',
+    view:'View', edit:'Edit', del:'Delete',
+    memberList:'Members list', addMember:'+ Add member',
+    name:'Name', phone:'Phone', contributionPerVisit:'Contribution/visit', totalPaid:'Total paid', debt:'Debt', status:'Status',
+    withDebt:'With debt', noDebt:'No debt',
+    paymentHistory:'Contributions history', addPayment:'+ Record contribution',
+    payer:'Contributor', visit:'Visit', date:'Date', amount:'Amount',
+    approved:'Approved', pending:'Pending',
+    debtsTitle:'4. Debts & contribution attendance',
+    debtsDesc:'The system compares each member against every recorded visit. If a contribution is missing or incomplete, the remaining amount is counted as debt.',
+    member:'Member', visitsRecorded:'Recorded visits', contributed:'Contributed', missed:'Missed', paidAmount:'Paid', debtRemain:'Remaining debt',
+    allPeople:'All', cleared:'Cleared',
+    reportTitle:'5. Financial summary', printPdf:'Print / Save PDF',
+    reportPerVisit:'Total collected per visit / patient', collectedTotal:'Total collected',
+    trashTitle:'Trash', trashDesc:'Deleted items can be restored.', emptyTrash:'Delete all permanently',
+    type:'Type', details:'Details', deletedAt:'Deleted at', restore:'Restore', deleteForever:'Delete permanently',
+    noVisits:'No visits match your search.',
+    noMembers:'No members match your search.',
+    noPayments:'No contributions match your search.',
+    noDebts:'No records match your search.',
+    noTrash:'Trash is empty.',
+    noVisitsYet:'No visits yet.',
+    countVisits:'visits', countMembers:'members', countPayments:'contributions',
+    patientFormTitle:'Patient details', editPatientTitle:'Edit patient details',
+    patientName:'Patient name', patientPlace:'Location / home', visitDateLabel:'Visit date', visitNoteLabel:'Reason / notes',
+    saveVisit:'Save and schedule visit', updateVisit:'Update visit details',
+    clearForm:'Clear form', cancel:'Cancel', close:'Close',
+    requiredMark:'All fields marked with an asterisk are required before saving.',
+    memberFormTitle:'Add member', editMemberTitle:'Edit member',
+    memberName:'Member name', memberPhone:'Phone number (optional)', amountPerVisit:'Contribution amount per visit (TSh)',
+    saveMember:'Save member', updateMember:'Update member', memberRequired:'Fields marked with * are required.',
+    paymentFormTitle:'Record contribution', editPaymentTitle:'Edit contribution',
+    payerLabel:'Member name', amountLabel:'Amount (TSh)', visitLabel:'Related visit', paymentDateLabel:'Contribution date', paymentStatusLabel:'Status (Approved)', paymentNoteLabel:'Notes (optional)',
+    chooseMember:'Select a member', chooseVisit:'Select a visit', chooseStatus:'Select status',
+    approvedOpt:'Approved', pendingOpt:'Pending',
+    savePayment:'Save', updatePayment:'Update contribution', paymentRequired:'Fill in all required fields before saving.',
+    errPatientName:'Patient name is required.', errPlace:'Location is required.', errVisitDate:'Visit date is required.', errVisitNote:'Visit notes are required.',
+    errMemberName:'Member name is required.', errAmount:'Enter a valid contribution amount.', errPayer:'Select a member.', errPayAmount:'Enter a valid amount.', errVisit:'Select a visit.', errPayDate:'Date is required.', errStatus:'Select contribution status.',
+    toastFillVisit:'Fill in all required visit fields.', toastVisitUpdated:'Visit details updated.', toastVisitSaved:'Visit saved.',
+    toastFillMember:'Fill in member details completely.', toastMemberUpdated:'Member details updated.', toastMemberSaved:'Member saved.',
+    toastFillPayment:'Fill in all required contribution fields before saving.', toastPaymentUpdated:'Contribution updated.', toastPaymentSaved:'Contribution saved.',
+    confirmDeleteVisit:'Delete visit for "{name}"?', confirmDeleteMember:'Delete "{name}"?', confirmDeletePayment:'Delete this contribution?',
+    toastVisitDeleted:'Visit moved to Trash.', toastMemberDeleted:'Member moved to Trash.', toastPaymentDeleted:'Contribution moved to Trash.',
+    visitDetails:'Visit details', memberDetails:'Member details', paymentDetails:'Contribution details',
+    visitCollected:'Total collected', approvedContribs:'Approved contributions count',
+    dueVisits:'Recorded visits', fullyContributed:'Fully contributed visits', missedOrIncomplete:'Missed/incomplete visits', totalApproved:'Total paid (approved)', remainingDebt:'Remaining debt', hasDebt:'Has debt', noDebtStatus:'No debt',
+    memberDeleted:'Deleted member', visitDeleted:'Deleted visit',
+    trashVisit:'Visit', trashMember:'Member', trashPayment:'Contribution', trashItem:'Item',
+    restored:'Restored.', confirmDeleteForever:'Delete this item permanently? This cannot be undone.', deletedForever:'Deleted permanently.',
+    trashEmpty:'Trash is empty.', confirmEmptyTrash:'Permanently delete all items in trash?', trashEmptied:'Trash emptied.',
+    footer:'Data is stored on your device.',
+    dash:'—',
+    phPatientName:'e.g. Juma Ally', phPlace:'Street, ward or area', phVisitNote:'Visit notes', phSearchVisit:'Search name, location, notes...',
+    phMemberName:'Full name', phPhone:'07XXXXXXXX', phSearchMember:'Search name or phone...',
+    phAmount:'e.g. 5000', phPayNote:'Cash, mobile money, etc.', phSearchPayment:'Search name, visit...', phSearchDebt:'Search member...', phSearchTrash:'Search in trash...',
+    themeDark:'Dark', themeLight:'Light', themeToLight:'Switch to light mode', themeToDark:'Switch to dark mode',
+    menuOpen:'Open menu',
+    paidStatusDebt:'Has debt', paidStatusOk:'No debt', paidStatusCleared:'Cleared'
+  }
+};
+
+let currentLang = 'sw';
+function t(key){ return (I18N[currentLang] && I18N[currentLang][key]) || I18N.sw[key] || key; }
+function getLang(){
+  try { const s = localStorage.getItem(LANG_KEY); if(s==='en'||s==='sw') return s; } catch(e){}
+  return 'sw';
+}
+function applyLang(lang){
+  currentLang = (lang === 'en') ? 'en' : 'sw';
+  document.documentElement.lang = currentLang;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{ const k=el.getAttribute('data-i18n'); if(k) el.textContent = t(k); });
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el=>{ const k=el.getAttribute('data-i18n-placeholder'); if(k) el.setAttribute('placeholder', t(k)); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(el=>{ const k=el.getAttribute('data-i18n-aria'); if(k) el.setAttribute('aria-label', t(k)); });
+  const swBtn = document.getElementById('langSw');
+  const enBtn = document.getElementById('langEn');
+  if(swBtn) swBtn.classList.toggle('active', currentLang==='sw');
+  if(enBtn) enBtn.classList.toggle('active', currentLang==='en');
+  // update dynamic bits
+  document.getElementById('todayLabel').textContent = t('today') + ': ' + today;
+  // theme button text respects lang
+  const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+  const icon = document.getElementById('themeToggleIcon');
+  const text = document.getElementById('themeToggleText');
+  const btn = document.getElementById('themeToggle');
+  if(icon) icon.textContent = isDark ? '☀' : '☾';
+  if(text) text.textContent = isDark ? t('themeLight') : t('themeDark');
+  if(btn) { btn.title = isDark ? t('themeToLight') : t('themeToDark'); }
+  // page title
+  const active = document.querySelector('.tab.active');
+  if(active) {
+    const tabId = active.dataset.tab;
+    const titles = {patient:t('pagePatient'), members:t('pageMembers'), payments:t('pagePayments'), debts:t('pageDebts'), report:t('pageReport'), trash:t('pageTrash')};
+    document.getElementById('pageTitle').textContent = titles[tabId] || t('appTitle');
+  }
+  if (typeof render === 'function') render();
+}
 function applyTheme(theme){
   const t = theme === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', t);
@@ -542,13 +730,17 @@ function initTheme(){
 initTheme();
 (function(){
   const btn = document.getElementById('themeToggle');
-  if(!btn) return;
-  btn.addEventListener('click', ()=>{
+  if(btn) btn.addEventListener('click', ()=>{
     const current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
     const next = current === 'dark' ? 'light' : 'dark';
     applyTheme(next);
     try { localStorage.setItem(THEME_KEY, next); } catch(e) {}
+    applyLang(currentLang); // refresh labels
   });
+  const sw = document.getElementById('langSw');
+  const en = document.getElementById('langEn');
+  if(sw) sw.addEventListener('click', ()=>{ applyLang('sw'); try{localStorage.setItem(LANG_KEY,'sw');}catch(e){} });
+  if(en) en.addEventListener('click', ()=>{ applyLang('en'); try{localStorage.setItem(LANG_KEY,'en');}catch(e){} });
 })();
 let db = JSON.parse(localStorage.getItem(KEY) || '{"members":[],"visits":[],"payments":[],"trash":[]}');
 // migrate older records
@@ -569,7 +761,7 @@ function moveToTrash(type, label, data){
   // keep trash reasonably sized
   if(db.trash.length > 200) db.trash = db.trash.slice(-200);
 }
-$('todayLabel').textContent = 'Leo: ' + today;
+$('todayLabel').textContent = t('today') + ': ' + today;
 $('visitDate').value = today;
 $('paymentDate').value = today;
 
@@ -660,8 +852,8 @@ function render(){
 function refreshSelects(){
   const payerVal = $('payer').value;
   const visitVal = $('visitSelect').value;
-  $('payer').innerHTML = '<option value="">Chagua mwanachama</option>' + db.members.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join('');
-  $('visitSelect').innerHTML = '<option value="">Chagua ziara</option>' + db.visits.map(v=>`<option value="${v.id}">${esc(v.name)} — ${esc(v.date)}</option>`).join('');
+  $('payer').innerHTML = `<option value="">${esc(t('chooseMember'))}</option>` + db.members.map(m=>`<option value="${m.id}">${esc(m.name)}</option>`).join('');
+  $('visitSelect').innerHTML = `<option value="">${esc(t('chooseVisit'))}</option>` + db.visits.map(v=>`<option value="${v.id}">${esc(v.name)} — ${esc(v.date)}</option>`).join('');
   if (payerVal && db.members.some(m=>m.id===payerVal)) $('payer').value = payerVal;
   if (visitVal && db.visits.some(v=>v.id===visitVal)) $('visitSelect').value = visitVal;
 }
@@ -678,19 +870,19 @@ function renderVisits(){
     if (f==='past') return v.date < today;
     return true;
   });
-  $('visitCountLabel').textContent = items.length + ' / ' + db.visits.length + ' ziara';
+  $('visitCountLabel').textContent = items.length + ' / ' + db.visits.length + ' ' + t('countVisits');
   $('visitsTable').innerHTML = items.length ? items.map(v=>`
     <tr>
       <td>${esc(v.name)}</td>
       <td>${esc(v.place)}</td>
       <td>${esc(v.date)}</td>
-      <td>${esc(v.note||'—')}</td>
+      <td>${esc(v.note||t('dash'))}</td>
       <td class="action-cell">
-        <button class="btn secondary sm" onclick="viewVisit('${v.id}')">Tazama</button>
-        <button class="btn sm" onclick="editVisit('${v.id}')">Hariri</button>
-        <button class="btn red sm" onclick="deleteVisit('${v.id}')">Futa</button>
+        <button class="btn secondary sm" onclick="viewVisit('${v.id}')">${esc(t('view'))}</button>
+        <button class="btn sm" onclick="editVisit('${v.id}')">${esc(t('edit'))}</button>
+        <button class="btn red sm" onclick="deleteVisit('${v.id}')">${esc(t('del'))}</button>
       </td>
-    </tr>`).join('') : '<tr><td colspan="5" class="empty">Hakuna ziara inayolingana na utafutaji.</td></tr>';
+    </tr>`).join('') : `<tr><td colspan="5" class="empty">${esc(t('noVisits'))}</td></tr>`;
 }
 
 function renderMembers(){
@@ -705,23 +897,23 @@ function renderMembers(){
     if (f==='clear') return s.debt === 0;
     return true;
   });
-  $('memberCountLabel').textContent = items.length + ' / ' + db.members.length + ' wanachama';
+  $('memberCountLabel').textContent = items.length + ' / ' + db.members.length + ' ' + t('countMembers');
   $('membersTable').innerHTML = items.length ? items.map(m=>{
     const s = memberStats(m);
     return `<tr>
       <td>${esc(m.name)}</td>
-      <td>${esc(m.phone||'—')}</td>
+      <td>${esc(m.phone||t('dash'))}</td>
       <td>${money(m.requiredAmount)}</td>
       <td>${money(s.paid)}</td>
       <td class="money">${money(s.debt)}</td>
-      <td><span class="badge ${s.debt>0?'danger':''}">${s.debt>0?'Ana deni':'Hana deni'}</span></td>
+      <td><span class="badge ${s.debt>0?'danger':''}">${s.debt>0?esc(t('paidStatusDebt')):esc(t('paidStatusOk'))}</span></td>
       <td class="action-cell">
-        <button class="btn secondary sm" onclick="viewMember('${m.id}')">Tazama</button>
-        <button class="btn sm" onclick="editMember('${m.id}')">Hariri</button>
-        <button class="btn red sm" onclick="deleteMember('${m.id}')">Futa</button>
+        <button class="btn secondary sm" onclick="viewMember('${m.id}')">${esc(t('view'))}</button>
+        <button class="btn sm" onclick="editMember('${m.id}')">${esc(t('edit'))}</button>
+        <button class="btn red sm" onclick="deleteMember('${m.id}')">${esc(t('del'))}</button>
       </td>
     </tr>`;
-  }).join('') : '<tr><td colspan="7" class="empty">Hakuna mwanajumuiya anayelingana na utafutaji.</td></tr>';
+  }).join('') : `<tr><td colspan="7" class="empty">${esc(t('noMembers'))}</td></tr>`;
 }
 
 function renderPayments(){
@@ -736,25 +928,25 @@ function renderPayments(){
     if (f!=='all') return p.status === f;
     return true;
   });
-  $('paymentCountLabel').textContent = items.length + ' / ' + db.payments.length + ' michango';
+  $('paymentCountLabel').textContent = items.length + ' / ' + db.payments.length + ' ' + t('countPayments');
   $('paymentsTable').innerHTML = items.length ? items.map(p=>{
     const m = db.members.find(x=>x.id===p.memberId);
     const v = db.visits.find(x=>x.id===p.visitId);
-    const statusLabel = p.status === 'approved' ? 'Imeidhinishwa' : 'Inasubiri';
+    const statusLabel = p.status === 'approved' ? t('approved') : t('pending');
     const badge = p.status === 'approved' ? '' : 'warn';
     return `<tr>
-      <td>${esc(m?.name||'Mwanachama amefutwa')}</td>
-      <td>${esc(v ? (v.name + ' — ' + v.date) : 'Ziara imefutwa')}</td>
-      <td>${esc(p.date||'—')}</td>
+      <td>${esc(m?.name||t('memberDeleted'))}</td>
+      <td>${esc(v ? (v.name + ' — ' + v.date) : t('visitDeleted'))}</td>
+      <td>${esc(p.date||t('dash'))}</td>
       <td class="money">${money(p.amount)}</td>
-      <td><span class="badge ${badge}">${statusLabel}</span></td>
+      <td><span class="badge ${badge}">${esc(statusLabel)}</span></td>
       <td class="action-cell">
-        <button class="btn secondary sm" onclick="viewPayment('${p.id}')">Tazama</button>
-        <button class="btn sm" onclick="editPayment('${p.id}')">Hariri</button>
-        <button class="btn red sm" onclick="deletePayment('${p.id}')">Futa</button>
+        <button class="btn secondary sm" onclick="viewPayment('${p.id}')">${esc(t('view'))}</button>
+        <button class="btn sm" onclick="editPayment('${p.id}')">${esc(t('edit'))}</button>
+        <button class="btn red sm" onclick="deletePayment('${p.id}')">${esc(t('del'))}</button>
       </td>
     </tr>`;
-  }).join('') : '<tr><td colspan="6" class="empty">Hakuna mchango unaolingana na utafutaji.</td></tr>';
+  }).join('') : `<tr><td colspan="6" class="empty">${esc(t('noPayments'))}</td></tr>`;
 }
 
 function renderDebts(){
@@ -777,22 +969,22 @@ function renderDebts(){
       <td>${s.missed}</td>
       <td>${money(s.paid)}</td>
       <td class="money">${money(s.debt)}</td>
-      <td><span class="badge ${s.debt>0?'danger':''}">${s.debt>0?'Ana deni':'Amekamilisha'}</span></td>
+      <td><span class="badge ${s.debt>0?'danger':''}">${s.debt>0?esc(t('paidStatusDebt')):esc(t('paidStatusCleared'))}</span></td>
     </tr>`;
-  }).join('') : '<tr><td colspan="7" class="empty">Hakuna taarifa zinazolingana.</td></tr>';
+  }).join('') : `<tr><td colspan="7" class="empty">${esc(t('noDebts'))}</td></tr>`;
 }
 
 function renderVisitTotals(){
   $('visitTotals').innerHTML = db.visits.length ? db.visits.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')).map(v=>
     `<tr><td>${esc(v.name)}</td><td>${esc(v.place)}</td><td>${esc(v.date)}</td><td class="money">${money(totalForVisit(v.id))}</td></tr>`
-  ).join('') : '<tr><td colspan="4" class="empty">Hakuna ziara.</td></tr>';
+  ).join('') : `<tr><td colspan="4" class="empty">${esc(t('noVisitsYet'))}</td></tr>`;
 }
 
 // VISIT CRUD / FORM MODAL
 function openVisitForm(mode){
   $('visitFormOverlay').classList.add('show');
   $('visitFormOverlay').setAttribute('aria-hidden','false');
-  $('visitFormTitle').textContent = mode === 'edit' ? 'Hariri taarifa za mgonjwa' : 'Taarifa za mgonjwa';
+  $('visitFormTitle').textContent = mode === 'edit' ? t('editPatientTitle') : t('patientFormTitle');
 }
 function closeVisitForm(){
   $('visitFormOverlay').classList.remove('show');
@@ -804,7 +996,7 @@ $('visitFormOverlay').addEventListener('click', e=>{ if(e.target === $('visitFor
 
 $('patientForm').addEventListener('submit', e=>{
   e.preventDefault();
-  if(!validateVisit()){ toast('Jaza sehemu zote zinazohitajika za ziara.', true); return; }
+  if(!validateVisit()){ toast(t('toastFillVisit'), true); return; }
   const payload = {
     name: $('patientName').value.trim(),
     place: $('patientPlace').value.trim(),
@@ -814,10 +1006,10 @@ $('patientForm').addEventListener('submit', e=>{
   if (editingVisitId){
     const v = db.visits.find(x=>x.id===editingVisitId);
     if (v) Object.assign(v, payload);
-    toast('Taarifa za ziara zimesasishwa.');
+    toast(t('toastVisitUpdated'));
   } else {
     db.visits.push({ id: uid(), ...payload });
-    toast('Ziara imehifadhiwa.');
+    toast(t('toastVisitSaved'));
   }
   resetVisitForm();
   closeVisitForm();
@@ -827,9 +1019,9 @@ function resetVisitForm(){
   editingVisitId = null;
   $('patientForm').reset();
   $('visitDate').value = today;
-  $('saveVisitBtn').textContent = 'Hifadhi taarifa na panga ziara';
+  $('saveVisitBtn').textContent = t('saveVisit');
   clearErrors(['patientName','patientPlace','visitDate','visitNote']);
-  $('visitFormTitle').textContent = 'Taarifa za mgonjwa';
+  $('visitFormTitle').textContent = t('patientFormTitle');
 }
 $('clearPatient').onclick = ()=>{ resetVisitForm(); };
 $('cancelVisitEdit').onclick = ()=>{ resetVisitForm(); closeVisitForm(); };
@@ -840,31 +1032,31 @@ window.editVisit = function(id){
   $('patientPlace').value = v.place;
   $('visitDate').value = v.date;
   $('visitNote').value = v.note || '';
-  $('saveVisitBtn').textContent = 'Sasisha taarifa za ziara';
+  $('saveVisitBtn').textContent = t('updateVisit');
   showSection('patient');
   openVisitForm('edit');
 };
 window.deleteVisit = function(id){
   const v = db.visits.find(x=>x.id===id); if(!v) return;
-  if(!confirm(`Futa ziara ya "${v.name}"?`)) return;
+  if(!confirm(t('confirmDeleteVisit').replace('{name}', v.name))) return;
   const related = db.payments.filter(p=>p.visitId===id);
-  moveToTrash('visit', `Ziara: ${v.name} (${v.date})`, {visit: v, payments: related});
+  moveToTrash('visit', `${t('trashVisit')}: ${v.name} (${v.date})`, {visit: v, payments: related});
   db.visits = db.visits.filter(x=>x.id!==id);
   db.payments = db.payments.filter(p=>p.visitId!==id);
   if (editingVisitId===id) { resetVisitForm(); closeVisitForm(); }
-  save(); toast('Ziara imehamishwa kwenye Takataka.');
+  save(); toast(t('toastVisitDeleted'));
 };
 window.viewVisit = function(id){
   const v = db.visits.find(x=>x.id===id); if(!v) return;
   const total = totalForVisit(v.id);
   const contributors = db.payments.filter(p=>p.visitId===id && p.status==='approved').length;
-  openModal('Maelezo ya Ziara', [
-    ['Mgonjwa', v.name],
-    ['Mahali', v.place],
-    ['Tarehe ya ziara', v.date],
-    ['Maelezo', v.note || '—'],
-    ['Jumla iliyokusanywa', money(total)],
-    ['Idadi ya michango (imeidhinishwa)', String(contributors)]
+  openModal(t('visitDetails'), [
+    [t('patient'), v.name],
+    [t('place'), v.place],
+    [t('visitDate'), v.date],
+    [t('notes'), v.note || t('dash')],
+    [t('visitCollected'), money(total)],
+    [t('approvedContribs'), String(contributors)]
   ]);
 };
 
@@ -872,7 +1064,7 @@ window.viewVisit = function(id){
 function openMemberForm(mode){
   $('memberFormOverlay').classList.add('show');
   $('memberFormOverlay').setAttribute('aria-hidden','false');
-  $('memberFormTitle').textContent = mode === 'edit' ? 'Hariri mwanajumuiya' : 'Sajili mwanajumuiya';
+  $('memberFormTitle').textContent = mode === 'edit' ? t('editMemberTitle') : t('memberFormTitle');
 }
 function closeMemberForm(){
   $('memberFormOverlay').classList.remove('show');
@@ -884,7 +1076,7 @@ $('memberFormOverlay').addEventListener('click', e=>{ if(e.target === $('memberF
 
 $('memberForm').addEventListener('submit', e=>{
   e.preventDefault();
-  if(!validateMember()){ toast('Jaza taarifa za mwanajumuiya kikamilifu.', true); return; }
+  if(!validateMember()){ toast(t('toastFillMember'), true); return; }
   const payload = {
     name: $('memberName').value.trim(),
     phone: $('memberPhone').value.trim(),
@@ -893,10 +1085,10 @@ $('memberForm').addEventListener('submit', e=>{
   if (editingMemberId){
     const m = db.members.find(x=>x.id===editingMemberId);
     if (m) Object.assign(m, payload);
-    toast('Taarifa za mwanajumuiya zimesasishwa.');
+    toast(t('toastMemberUpdated'));
   } else {
     db.members.push({ id: uid(), ...payload });
-    toast('Mwanajumuiya amehifadhiwa.');
+    toast(t('toastMemberSaved'));
   }
   resetMemberForm();
   closeMemberForm();
@@ -906,9 +1098,9 @@ function resetMemberForm(){
   editingMemberId = null;
   $('memberForm').reset();
   $('requiredAmount').value = 5000;
-  $('saveMemberBtn').textContent = 'Hifadhi mwanajumuiya';
+  $('saveMemberBtn').textContent = t('saveMember');
   clearErrors(['memberName','requiredAmount']);
-  $('memberFormTitle').textContent = 'Sajili mwanajumuiya';
+  $('memberFormTitle').textContent = t('memberFormTitle');
 }
 $('clearMember').onclick = ()=>{ resetMemberForm(); };
 $('cancelMemberEdit').onclick = ()=>{ resetMemberForm(); closeMemberForm(); };
@@ -918,33 +1110,33 @@ window.editMember = function(id){
   $('memberName').value = m.name;
   $('memberPhone').value = m.phone || '';
   $('requiredAmount').value = m.requiredAmount;
-  $('saveMemberBtn').textContent = 'Sasisha mwanajumuiya';
+  $('saveMemberBtn').textContent = t('updateMember');
   showSection('members');
   openMemberForm('edit');
 };
 window.deleteMember = function(id){
   const m = db.members.find(x=>x.id===id); if(!m) return;
-  if(!confirm(`Futa "${m.name}"?`)) return;
+  if(!confirm(t('confirmDeleteMember').replace('{name}', m.name))) return;
   const related = db.payments.filter(p=>p.memberId===id);
-  moveToTrash('member', `Mwanajumuiya: ${m.name}`, {member: m, payments: related});
+  moveToTrash('member', `${t('trashMember')}: ${m.name}`, {member: m, payments: related});
   db.members = db.members.filter(x=>x.id!==id);
   db.payments = db.payments.filter(p=>p.memberId!==id);
   if (editingMemberId===id) { resetMemberForm(); closeMemberForm(); }
-  save(); toast('Mwanajumuiya amehamishwa kwenye Takataka.');
+  save(); toast(t('toastMemberDeleted'));
 };
 window.viewMember = function(id){
   const m = db.members.find(x=>x.id===id); if(!m) return;
   const s = memberStats(m);
-  openModal('Maelezo ya Mwanajumuiya', [
-    ['Jina', m.name],
-    ['Simu', m.phone || '—'],
-    ['Mchango kwa ziara', money(m.requiredAmount)],
-    ['Ziara zilizorekodiwa', String(s.dueVisits)],
-    ['Ziara alizochangia kikamilifu', String(s.attended)],
-    ['Ziara alizokosa/kukamilisha', String(s.missed)],
-    ['Jumla aliyotoa (imeidhinishwa)', money(s.paid)],
-    ['Deni lililobaki', money(s.debt)],
-    ['Hali', s.debt>0 ? 'Ana deni' : 'Hana deni']
+  openModal(t('memberDetails'), [
+    [t('name'), m.name],
+    [t('phone'), m.phone || t('dash')],
+    [t('amountPerVisit'), money(m.requiredAmount)],
+    [t('dueVisits'), String(s.dueVisits)],
+    [t('fullyContributed'), String(s.attended)],
+    [t('missedOrIncomplete'), String(s.missed)],
+    [t('totalApproved'), money(s.paid)],
+    [t('remainingDebt'), money(s.debt)],
+    [t('status'), s.debt>0 ? t('hasDebt') : t('noDebtStatus')]
   ]);
 };
 
@@ -952,7 +1144,7 @@ window.viewMember = function(id){
 function openPaymentForm(mode){
   $('paymentFormOverlay').classList.add('show');
   $('paymentFormOverlay').setAttribute('aria-hidden','false');
-  $('paymentFormTitle').textContent = mode === 'edit' ? 'Hariri mchango' : 'Rekodi mchango';
+  $('paymentFormTitle').textContent = mode === 'edit' ? t('editPaymentTitle') : t('paymentFormTitle');
 }
 function closePaymentForm(){
   $('paymentFormOverlay').classList.remove('show');
@@ -964,7 +1156,7 @@ $('paymentFormOverlay').addEventListener('click', e=>{ if(e.target === $('paymen
 
 $('paymentForm').addEventListener('submit', e=>{
   e.preventDefault();
-  if(!validatePayment()){ toast('Jaza sehemu zote za mchango kabla ya kuhifadhi.', true); return; }
+  if(!validatePayment()){ toast(t('toastFillPayment'), true); return; }
   const payload = {
     memberId: $('payer').value,
     visitId: $('visitSelect').value,
@@ -976,10 +1168,10 @@ $('paymentForm').addEventListener('submit', e=>{
   if (editingPaymentId){
     const p = db.payments.find(x=>x.id===editingPaymentId);
     if (p) Object.assign(p, payload);
-    toast('Mchango umesasishwa.');
+    toast(t('toastPaymentUpdated'));
   } else {
     db.payments.push({ id: uid(), ...payload });
-    toast('Mchango umehifadhiwa.');
+    toast(t('toastPaymentSaved'));
   }
   resetPaymentForm();
   closePaymentForm();
@@ -989,9 +1181,9 @@ function resetPaymentForm(){
   editingPaymentId = null;
   $('paymentForm').reset();
   $('paymentDate').value = today;
-  $('savePaymentBtn').textContent = 'Hifadhi / Save';
+  $('savePaymentBtn').textContent = t('savePayment');
   clearErrors(['payer','paymentAmount','visitSelect','paymentDate','paymentStatus']);
-  $('paymentFormTitle').textContent = 'Rekodi mchango';
+  $('paymentFormTitle').textContent = t('paymentFormTitle');
 }
 $('clearPayment').onclick = ()=>{ resetPaymentForm(); };
 $('cancelPaymentEdit').onclick = ()=>{ resetPaymentForm(); closePaymentForm(); };
@@ -1004,32 +1196,32 @@ window.editPayment = function(id){
   $('paymentAmount').value = p.amount;
   $('paymentStatus').value = p.status || 'approved';
   $('paymentNote').value = p.note || '';
-  $('savePaymentBtn').textContent = 'Sasisha mchango';
+  $('savePaymentBtn').textContent = t('updatePayment');
   showSection('payments');
   openPaymentForm('edit');
 };
 window.deletePayment = function(id){
   const p = db.payments.find(x=>x.id===id); if(!p) return;
-  if(!confirm('Futa mchango huu?')) return;
+  if(!confirm(t('confirmDeletePayment'))) return;
   const m = db.members.find(x=>x.id===p.memberId);
   const v = db.visits.find(x=>x.id===p.visitId);
-  const label = `Mchango: ${m?m.name:'Mwanachama'} - ${money(p.amount)} (${v?v.name:'Ziara'})`;
+  const label = `${t('trashPayment')}: ${m?m.name:t('memberDeleted')} - ${money(p.amount)} (${v?v.name:t('visitDeleted')})`;
   moveToTrash('payment', label, {payment: p});
   db.payments = db.payments.filter(x=>x.id!==id);
   if (editingPaymentId===id) { resetPaymentForm(); closePaymentForm(); }
-  save(); toast('Mchango umehamishwa kwenye Takataka.');
+  save(); toast(t('toastPaymentDeleted'));
 };
 window.viewPayment = function(id){
   const p = db.payments.find(x=>x.id===id); if(!p) return;
   const m = db.members.find(x=>x.id===p.memberId);
   const v = db.visits.find(x=>x.id===p.visitId);
-  openModal('Maelezo ya Mchango', [
-    ['Mwanajumuiya', m ? m.name : 'Mwanachama amefutwa'],
-    ['Ziara', v ? (v.name + ' — ' + v.date) : 'Ziara imefutwa'],
-    ['Tarehe', p.date || '—'],
-    ['Kiasi', money(p.amount)],
-    ['Hali', p.status === 'approved' ? 'Imeidhinishwa (Approved)' : 'Inasubiri (Pending)'],
-    ['Maelezo', p.note || '—']
+  openModal(t('paymentDetails'), [
+    [t('member'), m ? m.name : t('memberDeleted')],
+    [t('visit'), v ? (v.name + ' — ' + v.date) : t('visitDeleted')],
+    [t('date'), p.date || t('dash')],
+    [t('amount'), money(p.amount)],
+    [t('status'), p.status === 'approved' ? t('approvedOpt') : t('pendingOpt')],
+    [t('notes'), p.note || t('dash')]
   ]);
 };
 
@@ -1047,19 +1239,19 @@ function renderTrash(){
   const count = (db.trash||[]).length;
   if (badge){ badge.textContent = count; badge.style.display = count ? 'inline-block' : 'none'; }
 
-  $('trashTable').innerHTML = items.length ? items.map(t=>{
-    const typeLabel = t.type==='visit' ? 'Ziara' : t.type==='member' ? 'Mwanajumuiya' : t.type==='payment' ? 'Mchango' : 'Kitu';
-    const when = t.deletedAt ? new Date(t.deletedAt).toLocaleString('sw-TZ') : '—';
+  $('trashTable').innerHTML = items.length ? items.map(tItem=>{
+    const typeLabel = tItem.type==='visit' ? t('trashVisit') : tItem.type==='member' ? t('trashMember') : tItem.type==='payment' ? t('trashPayment') : t('trashItem');
+    const when = tItem.deletedAt ? new Date(tItem.deletedAt).toLocaleString(currentLang==='en'?'en-US':'sw-TZ') : t('dash');
     return `<tr>
       <td><span class="badge warn">${esc(typeLabel)}</span></td>
-      <td>${esc(t.label)}</td>
+      <td>${esc(tItem.label)}</td>
       <td>${esc(when)}</td>
       <td class="action-cell">
-        <button class="btn secondary sm" onclick="restoreTrash('${t.id}')">Rudisha</button>
-        <button class="btn red sm" onclick="deleteTrashForever('${t.id}')">Futa kabisa</button>
+        <button class="btn secondary sm" onclick="restoreTrash('${tItem.id}')">${esc(t('restore'))}</button>
+        <button class="btn red sm" onclick="deleteTrashForever('${tItem.id}')">${esc(t('deleteForever'))}</button>
       </td>
     </tr>`;
-  }).join('') : '<tr><td colspan="4" class="empty">Hakuna kitu kwenye takataka.</td></tr>';
+  }).join('') : `<tr><td colspan="4" class="empty">${esc(t('noTrash'))}</td></tr>`;
 }
 window.restoreTrash = function(id){
   const t = (db.trash||[]).find(x=>x.id===id); if(!t) return;
@@ -1079,19 +1271,19 @@ window.restoreTrash = function(id){
     }
   }
   db.trash = db.trash.filter(x=>x.id!==id);
-  save(); toast('Kimerudishwa.');
+  save(); toast(t('restored'));
 };
 window.deleteTrashForever = function(id){
   const t = (db.trash||[]).find(x=>x.id===id); if(!t) return;
-  if(!confirm('Futa kabisa kitu hiki? Hakiwezi kurudishwa.')) return;
+  if(!confirm(t('confirmDeleteForever'))) return;
   db.trash = db.trash.filter(x=>x.id!==id);
-  save(); toast('Kimefutwa kabisa.');
+  save(); toast(t('deletedForever'));
 };
 $('emptyTrashBtn').addEventListener('click', ()=>{
-  if(!(db.trash||[]).length) return toast('Takataka tupu.');
-  if(!confirm('Futa kabisa vitu vyote vilivyo kwenye takataka?')) return;
+  if(!(db.trash||[]).length) return toast(t('trashEmpty'));
+  if(!confirm(t('confirmEmptyTrash'))) return;
   db.trash = [];
-  save(); toast('Takataka imefutwa.');
+  save(); toast(t('trashEmptied'));
 });
 $('trashSearch').addEventListener('input', renderTrash);
 $('trashSearch').addEventListener('change', renderTrash);
@@ -1124,11 +1316,11 @@ document.addEventListener('keydown', e=>{
 });
 
 // NAV / SIDEBAR
-const pageTitles = {patient:'Mgonjwa na Ziara', members:'Wanajumuiya', payments:'Michango', debts:'Madeni na Mahudhurio', report:'Muhtasari', trash:'Takataka'};
+function pageTitles(){ return {patient:t('pagePatient'), members:t('pageMembers'), payments:t('pagePayments'), debts:t('pageDebts'), report:t('pageReport'), trash:t('pageTrash')}; }
 function showSection(tabId){
   document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active', x.dataset.tab===tabId));
   document.querySelectorAll('.section').forEach(x=>x.classList.toggle('active', x.id===tabId));
-  $('pageTitle').textContent = pageTitles[tabId] || 'Ziara za Wagonjwa';
+  $('pageTitle').textContent = (pageTitles()[tabId] || t('appTitle'));
   closeSidebar();
 }
 document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click', ()=>showSection(b.dataset.tab)));
@@ -1145,7 +1337,7 @@ $('sidebarOverlay').addEventListener('click', closeSidebar);
   el.addEventListener('change', render);
 });
 
-render();
+applyLang(getLang());
 </script>
 </body>
 </html>
