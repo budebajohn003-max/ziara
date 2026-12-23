@@ -178,7 +178,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
       <button class="tab" data-tab="payments"><span class="dot"></span><span data-i18n="navPayments">Michango</span></button>
       <button class="tab" data-tab="debts"><span class="dot"></span><span data-i18n="navDebts">Madeni na Mahudhurio</span></button>
       <button class="tab" data-tab="report"><span class="dot"></span><span data-i18n="navReport">Muhtasari</span></button>
-      <button class="tab" data-tab="trash"><span class="dot"></span><span data-i18n="navTrash">Takataka</span> <span id="trashCountBadge" style="margin-left:auto;background:#ffffff22;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;display:none">0</span></button>
+      <button class="tab" data-tab="trash"><span class="dot"></span><span data-i18n="navTrash">Zilizofutwa</span> <span id="trashCountBadge" style="margin-left:auto;background:#ffffff22;color:#fff;border-radius:10px;padding:1px 7px;font-size:11px;display:none">0</span></button>
     </nav>
   </aside>
 
@@ -353,7 +353,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
         <div class="card">
           <div class="right" style="margin-bottom:10px;">
             <div>
-              <h2 style="margin:0;" data-i18n="trashTitle">Takataka</h2>
+              <h2 style="margin:0;" data-i18n="trashTitle">Zilizofutwa</h2>
               <span class="small" data-i18n="trashDesc">Vitu ulivyofuta vinaweza kurudishwa.</span>
             </div>
             <button class="btn red" id="emptyTrashBtn" type="button" data-i18n="emptyTrash">Futa kabisa zote</button>
@@ -361,7 +361,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 0 20px}
           <div class="toolbar">
             <div class="field search-field">
               <label for="trashSearch" data-i18n="search">Tafuta</label>
-              <input id="trashSearch" data-i18n-placeholder="phSearchTrash" placeholder="Tafuta kwenye takataka...">
+              <input id="trashSearch" data-i18n-placeholder="phSearchTrash" placeholder="Tafuta kwenye zilizofutwa...">
             </div>
             <div class="field filter">
               <label for="trashFilter" data-i18n="type">Aina</label>
@@ -539,8 +539,8 @@ const I18N = {
     appTitle:'Ziara za Wagonjwa',
     appSubtitle:'Mfumo wa michango na ufuatiliaji wa ziara.',
     language:'Lugha', menu:'Menyu',
-    navPatient:'Ziara', navMembers:'Wanajumuiya', navPayments:'Michango', navDebts:'Madeni na Mahudhurio', navReport:'Muhtasari', navTrash:'Takataka',
-    pagePatient:'Ziara', pageMembers:'Wanajumuiya', pagePayments:'Michango', pageDebts:'Madeni na Mahudhurio', pageReport:'Muhtasari', pageTrash:'Takataka',
+    navPatient:'Ziara', navMembers:'Wanajumuiya', navPayments:'Michango', navDebts:'Madeni na Mahudhurio', navReport:'Muhtasari', navTrash:'Zilizofutwa',
+    pagePatient:'Ziara', pageMembers:'Wanajumuiya', pagePayments:'Michango', pageDebts:'Madeni na Mahudhurio', pageReport:'Muhtasari', pageTrash:'Zilizofutwa',
     today:'Leo',
     statCollected:'Jumla ya fedha zilizokusanywa', statDebt:'Jumla ya fedha zinazodaiwa', statDebtMembers:'Wanachama wenye deni', statVisits:'Ziara zilizopangwa',
     visitSchedule:'Ratiba ya ziara', addPatient:'+ Taarifa za mgonjwa',
@@ -559,13 +559,13 @@ const I18N = {
     allPeople:'Wote', cleared:'Waliokamilisha',
     reportTitle:'5. Muhtasari wa fedha', printPdf:'Chapisha / Hifadhi PDF',
     reportPerVisit:'Jumla ya fedha kwa kila ziara / mgonjwa', collectedTotal:'Jumla iliyokusanywa',
-    trashTitle:'Takataka', trashDesc:'Vitu ulivyofuta vinaweza kurudishwa.', emptyTrash:'Futa kabisa zote',
+    trashTitle:'Zilizofutwa', trashDesc:'Vitu ulivyofuta vinaweza kurudishwa.', emptyTrash:'Futa kabisa zote',
     type:'Aina', details:'Maelezo', deletedAt:'Ilifutwa', restore:'Rudisha', deleteForever:'Futa kabisa',
     noVisits:'Hakuna ziara inayolingana na utafutaji.',
     noMembers:'Hakuna mwanajumuiya anayelingana na utafutaji.',
     noPayments:'Hakuna mchango unaolingana na utafutaji.',
     noDebts:'Hakuna taarifa zinazolingana.',
-    noTrash:'Hakuna kitu kwenye takataka.',
+    noTrash:'Hakuna kilichofutwa.',
     noVisitsYet:'Hakuna ziara.',
     countVisits:'ziara', countMembers:'wanachama', countPayments:'michango',
     patientFormTitle:'Taarifa za mgonjwa', editPatientTitle:'Hariri taarifa za mgonjwa',
@@ -587,19 +587,19 @@ const I18N = {
     toastFillMember:'Jaza taarifa za mwanajumuiya kikamilifu.', toastMemberUpdated:'Taarifa za mwanajumuiya zimesasishwa.', toastMemberSaved:'Mwanajumuiya amehifadhiwa.',
     toastFillPayment:'Jaza sehemu zote za mchango kabla ya kuhifadhi.', toastPaymentUpdated:'Mchango umesasishwa.', toastPaymentSaved:'Mchango umehifadhiwa.',
     confirmDeleteVisit:'Futa ziara ya "{name}"?', confirmDeleteMember:'Futa "{name}"?', confirmDeletePayment:'Futa mchango huu?',
-    toastVisitDeleted:'Ziara imehamishwa kwenye Takataka.', toastMemberDeleted:'Mwanajumuiya amehamishwa kwenye Takataka.', toastPaymentDeleted:'Mchango umehamishwa kwenye Takataka.',
+    toastVisitDeleted:'Ziara imehamishwa kwenye Zilizofutwa.', toastMemberDeleted:'Mwanajumuiya amehamishwa kwenye Zilizofutwa.', toastPaymentDeleted:'Mchango umehamishwa kwenye Zilizofutwa.',
     visitDetails:'Maelezo ya Ziara', memberDetails:'Maelezo ya Mwanajumuiya', paymentDetails:'Maelezo ya Mchango',
     visitCollected:'Jumla iliyokusanywa', approvedContribs:'Idadi ya michango (imeidhinishwa)',
     dueVisits:'Ziara zilizorekodiwa', fullyContributed:'Ziara alizochangia kikamilifu', missedOrIncomplete:'Ziara alizokosa/kukamilisha', totalApproved:'Jumla aliyotoa (imeidhinishwa)', remainingDebt:'Deni lililobaki', hasDebt:'Ana deni', noDebtStatus:'Hana deni',
     memberDeleted:'Mwanachama amefutwa', visitDeleted:'Ziara imefutwa',
     trashVisit:'Ziara', trashMember:'Mwanajumuiya', trashPayment:'Mchango', trashItem:'Kitu',
     restored:'Kimerudishwa.', confirmDeleteForever:'Futa kabisa kitu hiki? Hakiwezi kurudishwa.', deletedForever:'Kimefutwa kabisa.',
-    trashEmpty:'Takataka tupu.', confirmEmptyTrash:'Futa kabisa vitu vyote vilivyo kwenye takataka?', trashEmptied:'Takataka imefutwa.',
+    trashEmpty:'Hakuna zilizofutwa.', confirmEmptyTrash:'Futa kabisa vitu vyote vilivyofutwa?', trashEmptied:'Zilizofutwa zimeondolewa.',
     footer:'Taarifa zinahifadhiwa kwenye kifaa chako.',
     dash:'—',
     phPatientName:'Mfano: Juma Ally', phPlace:'Mtaa, kata au eneo', phVisitNote:'Maelezo ya ziara', phSearchVisit:'Tafuta jina, mahali, maelezo...',
     phMemberName:'Jina kamili', phPhone:'07XXXXXXXX', phSearchMember:'Tafuta jina au simu...',
-    phAmount:'Mfano: 5000', phPayNote:'Taslimu, simu n.k.', phSearchPayment:'Tafuta jina, ziara...', phSearchDebt:'Tafuta mwanajumuiya...', phSearchTrash:'Tafuta kwenye takataka...',
+    phAmount:'Mfano: 5000', phPayNote:'Taslimu, simu n.k.', phSearchPayment:'Tafuta jina, ziara...', phSearchDebt:'Tafuta mwanajumuiya...', phSearchTrash:'Tafuta kwenye zilizofutwa...',
     themeDark:'Giza', themeLight:'Mwanga', themeToLight:'Badili kwenda mwanga', themeToDark:'Badili kwenda giza',
     menuOpen:'Fungua menyu',
     paidStatusDebt:'Ana deni', paidStatusOk:'Hana deni', paidStatusCleared:'Amekamilisha'
@@ -608,8 +608,8 @@ const I18N = {
     appTitle:'Patient Visits',
     appSubtitle:'Contributions and visit tracking made simple.',
     language:'Language', menu:'Menu',
-    navPatient:'Visits', navMembers:'Members', navPayments:'Contributions', navDebts:'Debts & Attendance', navReport:'Summary', navTrash:'Trash',
-    pagePatient:'Visits', pageMembers:'Members', pagePayments:'Contributions', pageDebts:'Debts & Attendance', pageReport:'Summary', pageTrash:'Trash',
+    navPatient:'Visits', navMembers:'Members', navPayments:'Contributions', navDebts:'Debts & Attendance', navReport:'Summary', navTrash:'Deleted',
+    pagePatient:'Visits', pageMembers:'Members', pagePayments:'Contributions', pageDebts:'Debts & Attendance', pageReport:'Summary', pageTrash:'Deleted',
     today:'Today',
     statCollected:'Total collected', statDebt:'Total owed', statDebtMembers:'Members with debt', statVisits:'Scheduled visits',
     visitSchedule:'Visit schedule', addPatient:'+ Patient details',
@@ -628,7 +628,7 @@ const I18N = {
     allPeople:'All', cleared:'Cleared',
     reportTitle:'5. Financial summary', printPdf:'Print / Save PDF',
     reportPerVisit:'Total collected per visit / patient', collectedTotal:'Total collected',
-    trashTitle:'Trash', trashDesc:'Deleted items can be restored.', emptyTrash:'Delete all permanently',
+    trashTitle:'Deleted', trashDesc:'Deleted items can be restored.', emptyTrash:'Delete all permanently',
     type:'Type', details:'Details', deletedAt:'Deleted at', restore:'Restore', deleteForever:'Delete permanently',
     noVisits:'No visits match your search.',
     noMembers:'No members match your search.',
